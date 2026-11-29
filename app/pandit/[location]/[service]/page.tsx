@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { PUJA_PRICING_DATA } from "@/lib/pujaPricing";
 
-export const dynamic = "force-static";
+
 
 interface LocalityDetails {
   name: string;
