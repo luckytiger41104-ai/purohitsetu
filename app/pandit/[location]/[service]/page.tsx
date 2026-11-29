@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { PUJA_PRICING_DATA } from "@/lib/pujaPricing";
 
 export const dynamic = "force-static";
 
@@ -235,12 +236,17 @@ export async function generateMetadata({
 
   const locData = ALL_LOCALITIES[locKey];
   const serviceTitle = formatServiceName(servKey);
+  const pricingInfo = PUJA_PRICING_DATA[servKey];
 
   if (!locData) return {};
 
+  const priceSnippet = pricingInfo
+    ? ` Dakshina starts at ${pricingInfo.startingPrice} (${pricingInfo.duration}).`
+    : "";
+
   return {
     title: `Book Verified ${serviceTitle} in ${locData.name}, Bangalore - Hindi Pandit | PurohitSetu`,
-    description: `Book verified North Indian Hindi Vedic Pandits for ${serviceTitle} in ${locData.name}, Bengaluru. Serving ${locData.popularApartments.slice(0, 3).join(", ")} with ${locData.reachTime} reach time.`,
+    description: `Book verified North Indian Hindi Vedic Pandits for ${serviceTitle} in ${locData.name}, Bengaluru.${priceSnippet} Serving ${locData.popularApartments.slice(0, 3).join(", ")} with ${locData.reachTime} reach time.`,
     alternates: {
       canonical: `https://www.purohitsetu.in/pandit/${locKey}/${servKey}`,
     },
@@ -262,6 +268,7 @@ export default async function HyperlocalServicePage({
   }
 
   const serviceTitle = formatServiceName(servKey);
+  const pricingInfo = PUJA_PRICING_DATA[servKey];
   const bookingUrlWithParams = `/?puja=${encodeURIComponent(serviceTitle)}&area=${encodeURIComponent(locData.name)}#booking-section`;
 
   const breadcrumbSchema = {
@@ -289,6 +296,8 @@ export default async function HyperlocalServicePage({
     ],
   };
 
+  const numericLowPrice = pricingInfo?.startingPrice.replace(/[^0-9]/g, "");
+
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -297,11 +306,46 @@ export default async function HyperlocalServicePage({
     provider: { "@id": "https://www.purohitsetu.in/#organization" },
     areaServed: { "@type": "Place", name: `${locData.name}, Bengaluru` },
     availableLanguage: ["Hindi", "Sanskrit", "Maithili", "Bhojpuri"],
+    ...(pricingInfo && numericLowPrice
+      ? {
+          offers: {
+            "@type": "AggregateOffer",
+            priceCurrency: "INR",
+            lowPrice: numericLowPrice,
+            offerCount: pricingInfo.tiers.length,
+          },
+        }
+      : {}),
   };
+
+  const faqSchema = pricingInfo
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: `What is the Dakshina or cost for ${serviceTitle} in ${locData.name}, Bengaluru?`,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: `${serviceTitle} in ${locData.name}, Bengaluru starts from ${pricingInfo.startingPrice} and typically takes ${pricingInfo.duration}. Options are available both without samagri and with complete puja samagri brought by our North Indian Hindi Acharya. Final Dakshina can be discussed directly with our Head Acharya.`,
+            },
+          },
+          {
+            "@type": "Question",
+            name: `Does the Pandit bring Puja Samagri in ${locData.name}?`,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: `Yes, PurohitSetu offers both 'Without Samagri' and 'With Samagri' packages in ${locData.name}. ${locData.localSamagriNote}`,
+            },
+          },
+        ],
+      }
+    : null;
 
   const pageSchema = {
     "@context": "https://schema.org",
-    "@graph": [breadcrumbSchema, serviceSchema],
+    "@graph": [breadcrumbSchema, serviceSchema, ...(faqSchema ? [faqSchema] : [])],
   };
 
   return (
@@ -369,13 +413,18 @@ export default async function HyperlocalServicePage({
           <span className="inline-block bg-amber-100 text-amber-950 border border-amber-300 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
             👥 {locData.panditCount}
           </span>
+          {pricingInfo && (
+            <span className="inline-block bg-emerald-100 text-emerald-950 border border-emerald-300 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+              ⏱️ Duration: {pricingInfo.duration} • From {pricingInfo.startingPrice}
+            </span>
+          )}
         </div>
 
         <h1 className="text-2xl sm:text-4xl font-black text-slate-900 leading-tight mb-3">
           Book Verified <span className="text-orange-700">{serviceTitle}</span> in {locData.name}, Bangalore
         </h1>
         <p className="text-xs sm:text-sm text-slate-700 max-w-2xl mx-auto leading-relaxed mb-6">
-          Experienced North Indian, Hindi, Maithili &amp; Bhojpuri speaking Acharyas for authentic {serviceTitle} rituals across {locData.name}. 100% Shastric Vidhi, verified Hawan Samagri kit, and zero upfront fee.
+          Experienced North Indian, Hindi, Maithili &amp; Bhojpuri speaking Acharyas for authentic {serviceTitle} rituals across {locData.name}. 100% Shastric Vidhi, verified Hawan Samagri kit, and flexible Dakshina consultation.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-3">
@@ -393,6 +442,89 @@ export default async function HyperlocalServicePage({
           </a>
         </div>
       </section>
+
+      {/* TRANSPARENT DAKSHINA, PACKAGES & WHATSAPP BARGAIN SECTION */}
+      {pricingInfo && (
+        <section className="max-w-5xl mx-auto px-4 mb-6">
+          <div className="bg-white rounded-2xl border border-amber-300 p-5 sm:p-6 shadow-sm">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-amber-100">
+              <div>
+                <h2 className="text-base sm:text-lg font-black text-slate-900">
+                  🪔 {serviceTitle} Dakshina &amp; Packages in {locData.name}
+                </h2>
+                <p className="text-[11px] text-slate-600">
+                  Typical Ritual Duration: <strong>{pricingInfo.duration}</strong> • Starting Dakshina: <strong>{pricingInfo.startingPrice}</strong>
+                </p>
+              </div>
+              <span className="text-[11px] bg-orange-100 text-orange-950 border border-orange-200 px-3 py-1 rounded-full font-bold">
+                💬 Flexible Dakshina on Call/WhatsApp
+              </span>
+            </div>
+
+            <div className="space-y-3">
+              {pricingInfo.tiers.map((tier, idx) => {
+                const whatsappMsg = encodeURIComponent(
+                  `Namaste Acharya ji, I want to book ${serviceTitle} in ${locData.name}, Bengaluru.\nSelected Package: ${tier.name} (${tier.price}).\nPlease share muhurat availability and finalize Dakshina.`
+                );
+                const whatsappHref = `https://wa.me/91${SUPPORT_PHONE}?text=${whatsappMsg}`;
+
+                return (
+                  <div
+                    key={idx}
+                    className="rounded-xl border border-amber-200 bg-[#FFFDF7] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-orange-400 transition"
+                  >
+                    <div className="flex-1 space-y-1">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h3 className="text-xs sm:text-sm font-black text-slate-900">
+                          {tier.name}
+                        </h3>
+                        <span className="text-xs font-black bg-orange-700 text-white px-2.5 py-0.5 rounded-md">
+                          {tier.price}
+                        </span>
+                      </div>
+                      <p className="text-xs text-slate-700 leading-relaxed">
+                        {tier.benefit}
+                      </p>
+                    </div>
+
+                    {/* Direct WhatsApp Bargain & Booking Button right beside each tier */}
+                    <div className="flex flex-col sm:items-end shrink-0 gap-1">
+                      <a
+                        href={whatsappHref}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center justify-center gap-1.5 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow transition whitespace-nowrap"
+                      >
+                        💬 Discuss &amp; Book on WhatsApp
+                      </a>
+                      <span className="text-[10px] text-slate-500 text-center sm:text-right">
+                        Talk to Acharya to finalize Dakshina
+                      </span>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Flexible Dakshina / Bargain Note */}
+            <div className="mt-4 bg-amber-50 border border-amber-200 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <p className="text-[11px] text-slate-700 leading-relaxed">
+                <strong>🤝 Flexible Dakshina Policy:</strong> {pricingInfo.note}
+              </p>
+              <a
+                href={`https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(
+                  `Namaste Acharya ji, I want to discuss custom Dakshina and details for ${serviceTitle} in ${locData.name}.`
+                )}`}
+                target="_blank"
+                rel="noreferrer"
+                className="text-xs font-bold text-orange-800 hover:text-orange-950 underline underline-offset-2 shrink-0"
+              >
+                Negotiate / Ask Custom Quote →
+              </a>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* LOCAL APARTMENTS & PROTOCOL CARD */}
       <section className="max-w-5xl mx-auto px-4 mb-4">
