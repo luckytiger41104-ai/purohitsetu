@@ -7,6 +7,12 @@ import { useSearchParams, useRouter } from "next/navigation";
 import { supabase } from "@/lib/supabaseClient";
 import { triggerNewBookingNotification } from "@/lib/notifyPandits";
 
+interface PujaTier {
+  name: string;
+  price: string;
+  benefit: string;
+}
+
 interface PujaItem {
   id: string;
   name: string;
@@ -19,6 +25,8 @@ interface PujaItem {
   tag: string;
   img: string;
   seoKeyword: string;
+  startingPrice: string;
+  tiers: PujaTier[];
 }
 
 const BOOKING_TOKEN_PRESETS = [101, 251, 501, 1100, 2100, 5100];
@@ -46,6 +54,24 @@ const BENGALURU_LOCALITIES = [
   "KR Puram",
 ];
 
+const ANNAPRASHAN_TIERS: PujaTier[] = [
+  {
+    name: "Essential Blessing (1 Pandit • Without Samagri)",
+    price: "₹2,500",
+    benefit: "Complete Vedic Sankalp, Ganesh-Gauri Pujan, and sacred first-grain blessings—clear samagri checklist shared beforehand.",
+  },
+  {
+    name: "Most Popular: All-Inclusive Kit (1 Pandit • With Samagri)",
+    price: "₹3,500",
+    benefit: "Zero market run-around—our Gurukul-trained Acharya brings 100% pure hawan herbs, kalash items, and puja samagri to your doorstep.",
+  },
+  {
+    name: "Grand Family Celebration (2 Pandits • Full Vedic Vidhi)",
+    price: "₹4,500",
+    benefit: "Dual Acharyas chanting auspicious Vedic Suktas with an elaborate Havan for larger family gatherings.",
+  },
+];
+
 const RAW_PUJA_LIST: PujaItem[] = [
   {
     id: "annaprashan",
@@ -59,6 +85,8 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Child Milestone",
     img: "/poojas/annaprasan sanskar pooja.png",
     seoKeyword: "Annaprashan Pandit Bangalore First Feeding Ceremony",
+    startingPrice: "₹2,500",
+    tiers: ANNAPRASHAN_TIERS,
   },
   {
     id: "antim-sanskar",
@@ -72,6 +100,19 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Sacred Final Journey",
     img: "/poojas/antaimsanskar.jpeg",
     seoKeyword: "Antim Sanskar Last Rites Pandit Bangalore Cremation Rites",
+    startingPrice: "₹1,100 (Combo) / ₹6,100",
+    tiers: [
+      {
+        name: "Standard Antim Sanskar Vidhi",
+        price: "₹6,100",
+        benefit: "Compassionate, step-by-step guidance from home departure to crematorium rituals as per Garuda Purana.",
+      },
+      {
+        name: "Special Shradh Combo Offer",
+        price: "₹1,100 Net",
+        benefit: "Pay ₹6,100 during Antim Sanskar; ₹5,000 is directly adjusted or refunded when you book Shradh/Terahvin with us.",
+      },
+    ],
   },
   {
     id: "bagalamukhi-anushthan",
@@ -85,6 +126,19 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Enemy Victory",
     img: "/poojas/Bagulamukhi Anushthan.png",
     seoKeyword: "Bagalamukhi Anushthan Hawan Acharya Bengaluru",
+    startingPrice: "₹5,000",
+    tiers: [
+      {
+        name: "Starting Package (Base Anushthan)",
+        price: "Starting ₹5,000",
+        benefit: "Authentic Tantrokta and Vedic Maa Bagalamukhi mantra japa and hawan for protection and victory over obstacles.",
+      },
+      {
+        name: "Multi-Pandit Maha Anushthan",
+        price: "Custom Quote",
+        benefit: "Number of Acharyas and japa count tailored to your specific sankalp and family requirement.",
+      },
+    ],
   },
   {
     id: "bhoomi-pooja",
@@ -98,6 +152,12 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Construction Milestone",
     img: "/poojas/Bhoomi Pooja.png",
     seoKeyword: "Bhoomi Pooja Pandit in Bangalore Foundation Ceremony",
+    startingPrice: "₹3,500",
+    tiers: [
+      { name: "1 Pandit (Without Samagri)", price: "₹3,500", benefit: "Vastu Purush, Sheshnag, and Bhumi Devi worship before starting new construction." },
+      { name: "1 Pandit (With Samagri)", price: "₹4,100", benefit: "Includes essential hawan samagri, kalash items, and foundation consecration materials." },
+      { name: "2 Pandits (With Samagri)", price: "₹5,100", benefit: "Synchronized Vedic mantras and detailed Vastu Havan for residential or commercial plots." },
+    ],
   },
   {
     id: "birthday-aayushya",
@@ -111,6 +171,12 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Longevity & Health",
     img: "/poojas/birthday.jpeg",
     seoKeyword: "Ayushya Hawan Birthday Puja Pandit Bangalore",
+    startingPrice: "₹3,100",
+    tiers: [
+      { name: "Without Samagri", price: "₹3,100", benefit: "Ayushya Sukta path, Nakshatra shanti, and longevity blessings for the birthday person." },
+      { name: "With Samagri", price: "₹4,100", benefit: "All hawan herbs, ghee, and puja samagri arranged by the Acharya for a smooth home ceremony." },
+      { name: "2 Pandits", price: "₹5,100", benefit: "Extended Vedic recitation, Navagraha peace offerings, and grand family ashivad." },
+    ],
   },
   {
     id: "dhanteras-puja",
@@ -124,6 +190,12 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Health & Wealth",
     img: "/poojas/dhanteras pooja.jpeg",
     seoKeyword: "Dhanteras Dhanvantari Puja Pandit Bangalore",
+    startingPrice: "₹4,500",
+    tiers: [
+      { name: "Without Samagri", price: "₹4,500", benefit: "Lord Dhanvantari, Kuber, and Lakshmi puja for health, wealth, and business prosperity." },
+      { name: "With Samagri", price: "₹6,100", benefit: "Complete festive puja kit and hawan materials brought directly to your home or office." },
+      { name: "2 Pandits", price: "₹7,100", benefit: "Dual Acharya Vedic chanting, Kanakadhara Stotram path, and elaborate hawan." },
+    ],
   },
   {
     id: "diwali-puja",
@@ -137,6 +209,12 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Festival of Lights",
     img: "/poojas/diwali pooja.jpeg",
     seoKeyword: "Diwali Lakshmi Ganesh Pujan Pandit Bangalore",
+    startingPrice: "₹4,500",
+    tiers: [
+      { name: "Without Samagri", price: "₹4,500", benefit: "Traditional North Indian Shubh Muhurat Lakshmi-Ganesh, Kuber, and Bahi-Khata pujan." },
+      { name: "With Samagri", price: "₹6,100", benefit: "Complete Diwali puja samagri, lotus/kalash items, and hawan herbs included." },
+      { name: "2 Pandits", price: "₹7,100", benefit: "Sri Suktam chanting by two Gurukul Acharyas for auspicious year-round abundance." },
+    ],
   },
   {
     id: "durga-saptashati",
@@ -150,6 +228,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Shakti Upasana",
     img: "/poojas/durgasaptsati.jpeg",
     seoKeyword: "Durga Saptashati Path Pandit Bangalore",
+    startingPrice: "Custom",
+    tiers: [
+      { name: "Customized Path & Pujan", price: "As per Recommendation", benefit: "Yajman recommendation ke anusar sankalp, path ke din aur samagri requirement tay ki jati hai." },
+    ],
   },
   {
     id: "ekadashi-udyapan",
@@ -163,6 +245,8 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Vishnu Param Vrat",
     img: "/poojas/Ekadashi udyapan.png",
     seoKeyword: "Ekadashi Vrat Udyapan Purohit Bangalore",
+    startingPrice: "₹2,500",
+    tiers: ANNAPRASHAN_TIERS,
   },
   {
     id: "engagement-sagai",
@@ -176,6 +260,11 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Pre-Wedding",
     img: "/poojas/engement pooja.jpeg",
     seoKeyword: "Sagai Engagement Pandit in Bangalore Hindi Purohit",
+    startingPrice: "₹5,100",
+    tiers: [
+      { name: "1 Pandit (With Samagri)", price: "₹5,100", benefit: "Ganesh-Gauri pujan, Tilak, Roka, and sacred ring exchange blessings with full puja samagri." },
+      { name: "2 Pandits (With Samagri)", price: "₹7,000", benefit: "Two Acharyas conducting both bride and groom side rituals smoothly with complete samagri." },
+    ],
   },
   {
     id: "gandmool-shanti",
@@ -189,6 +278,12 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Nakshatra Shanti",
     img: "/poojas/Gandmool Nakshatra shanti Pooja.png",
     seoKeyword: "Gandmool Shanti Puja Pandit in Bangalore 27 Nakshatra",
+    startingPrice: "₹6,100",
+    tiers: [
+      { name: "Without Samagri", price: "₹6,100", benefit: "27-well/holy water ritual, Nakshatra japa, and Havan for children born under Gandmool nakshatras." },
+      { name: "With Samagri", price: "₹7,100", benefit: "Includes specialized medicinal herbs, navagraha woods, and complete shanti samagri." },
+      { name: "2 Pandits", price: "₹8,100", benefit: "Synchronized Vedic japa and grand hawan for complete planetary harmony." },
+    ],
   },
   {
     id: "godh-bharai",
@@ -202,6 +297,8 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Maternal Blessing",
     img: "/poojas/godbharai pooja.jpeg",
     seoKeyword: "Godh Bharai Baby Shower Pandit Bengaluru",
+    startingPrice: "₹2,500",
+    tiers: ANNAPRASHAN_TIERS,
   },
   {
     id: "griha-pravesh-puja",
@@ -215,6 +312,12 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Most Auspicious",
     img: "/poojas/griha pravesh.jpeg",
     seoKeyword: "Griha Pravesh Pandit in Bangalore Housewarming Puja",
+    startingPrice: "₹6,100",
+    tiers: [
+      { name: "Without Samagri", price: "₹6,100", benefit: "Complete Dwar Puja, Kalash Sthapana, Navagraha, Vastu Shanti, and Satyanarayan/Hawan vidhi." },
+      { name: "With Samagri", price: "₹7,100", benefit: "Complete Griha Pravesh hawan and puja kit arranged by our Acharya." },
+      { name: "2 Pandits", price: "₹9,100", benefit: "Two Acharyas performing Vastu Havan and Satyanarayan Katha simultaneously." },
+    ],
   },
   {
     id: "kaal-sarp",
@@ -228,6 +331,11 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Dosha Shanti",
     img: "/poojas/kaalsarp dosh pooja.jpeg",
     seoKeyword: "Kaal Sarp Dosh Nivaran Puja Bangalore Pandit",
+    startingPrice: "₹5,000",
+    tiers: [
+      { name: "Starting Package", price: "Starting ₹5,000", benefit: "Rahu-Ketu shanti, Nag Devta pujan, and Vedic Havan to reduce horoscope obstacles." },
+      { name: "Customized Anushthan", price: "Custom Quote", benefit: "Final Dakshina decided based on kundli dosha severity and number of Acharyas." },
+    ],
   },
   {
     id: "karnavedha",
@@ -241,6 +349,8 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Health & Sanskar",
     img: "/poojas/karnbhed sanskar.jpeg",
     seoKeyword: "Karnavedha Sanskar Pandit Ji Bangalore",
+    startingPrice: "₹2,500",
+    tiers: ANNAPRASHAN_TIERS,
   },
   {
     id: "mangal-dosh",
@@ -254,6 +364,11 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Manglik Relief",
     img: "/poojas/mangaldosh.jpeg",
     seoKeyword: "Mangal Dosh Shanti Hawan Pandit Bangalore",
+    startingPrice: "₹5,000",
+    tiers: [
+      { name: "Starting Package", price: "Starting ₹5,000", benefit: "Bhauma / Mangal Chandika mantra japa and hawan for marriage and career harmony." },
+      { name: "Customized Anushthan", price: "Custom Quote", benefit: "Scaled according to Yajman's horoscope requirement and number of Pandits." },
+    ],
   },
   {
     id: "mangalvari-udyapan",
@@ -267,6 +382,8 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Sankat Mochan",
     img: "/poojas/Mangalvari udyapan.png",
     seoKeyword: "Mangalwar Vrat Udyapan Pandit Bangalore",
+    startingPrice: "₹2,500",
+    tiers: ANNAPRASHAN_TIERS,
   },
   {
     id: "manglik-dosh-shanti",
@@ -280,6 +397,11 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Manglik Rectification",
     img: "/poojas/Manglik dosh shanti pooja.png",
     seoKeyword: "Manglik Dosh Puja in Bangalore North Indian Pandit",
+    startingPrice: "₹5,000",
+    tiers: [
+      { name: "Starting Package", price: "Starting ₹5,000", benefit: "Authentic Vedic pacification of Mars affliction prior to marriage with sacred hawan." },
+      { name: "Customized Anushthan", price: "Custom Quote", benefit: "Final package finalized after reviewing horoscope requirements with our Acharya." },
+    ],
   },
   {
     id: "vivah-sanskar",
@@ -293,6 +415,11 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Sacred Matrimony",
     img: "/poojas/marriage ppoja.jpeg",
     seoKeyword: "Vedic Vivah Marriage Pandit in Bangalore North Indian Style",
+    startingPrice: "₹11,000",
+    tiers: [
+      { name: "Starting Package", price: "Starting ₹11,000", benefit: "Jaimala, Kanyadaan, Gathbandhan, Saptapadi, and Sindoor Daan performed in authentic North Indian tradition." },
+      { name: "Full Wedding Package", price: "Custom Quote", benefit: "Customized for Haldi, Mehendi, Mandap, and multi-Pandit wedding ceremonies." },
+    ],
   },
   {
     id: "mundan-sanskar",
@@ -306,6 +433,8 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Purification Rite",
     img: "/poojas/mundan sanskar.jpeg",
     seoKeyword: "Mundan Sanskar Pandit in Bangalore North Indian Vidhi",
+    startingPrice: "₹2,500",
+    tiers: ANNAPRASHAN_TIERS,
   },
   {
     id: "murti-pranpratistha",
@@ -319,6 +448,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Consecration Rite",
     img: "/poojas/Murti  pranpratistha.png",
     seoKeyword: "Murti Pranpratistha Pandit Bangalore Temple Consecration",
+    startingPrice: "Custom",
+    tiers: [
+      { name: "Custom Consecration", price: "As per Recommendation", benefit: "Yajman ki recommendation aur sankalp ke anusaar tay hoga." },
+    ],
   },
   {
     id: "namkaran-sanskar",
@@ -332,6 +465,8 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Child Milestone",
     img: "/poojas/Namkaran sanskar.png",
     seoKeyword: "Namkaran Sanskar Pandit in Bangalore Naming Ceremony",
+    startingPrice: "₹2,500",
+    tiers: ANNAPRASHAN_TIERS,
   },
   {
     id: "namsanskar-alternate",
@@ -345,6 +480,12 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Special Vedic Rite",
     img: "/poojas/namsanskar.jpeg",
     seoKeyword: "Vedic Namkaran Sanskar Ceremony Bangalore",
+    startingPrice: "₹3,100",
+    tiers: [
+      { name: "Without Samagri", price: "₹3,100", benefit: "Detailed Janma Nakshatra shanti, Navagraha puja, and formal naming sankalp." },
+      { name: "With Samagri", price: "₹4,100", benefit: "Complete special vidhi samagri and hawan materials arranged by the Acharya." },
+      { name: "2 Pandits (With Samagri)", price: "₹5,100", benefit: "Two Acharyas performing parallel Vedic recitation and grand Ayushya Havan." },
+    ],
   },
   {
     id: "navchandi-yagya",
@@ -358,6 +499,11 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Grand Anushthan",
     img: "/poojas/navchandi hawan.jpeg",
     seoKeyword: "Navchandi Mahayagya Hawan Acharya Bengaluru",
+    startingPrice: "₹6,100",
+    tiers: [
+      { name: "1 Pandit (With Samagri)", price: "₹6,100", benefit: "Sacred Devi recitation and Navchandi Hawan with complete yagya samagri included." },
+      { name: "2 Pandits (With Samagri)", price: "₹7,100", benefit: "Two Acharyas for synchronized Durga Saptashati chanting and grand hawan." },
+    ],
   },
   {
     id: "navratri-puja",
@@ -371,6 +517,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Navratri Special",
     img: "/poojas/navratri pooja.jpeg",
     seoKeyword: "Navratri Ghatasthapana Pandit Bangalore Durga Puja",
+    startingPrice: "₹4,100",
+    tiers: [
+      { name: "Standard Package", price: "₹4,100", benefit: "Kuch saman Pandit ji lekar aayenge, kuch yajman ko rakhna hoga (kalash, flowers, fruits)." },
+    ],
   },
   {
     id: "pitra-dosh",
@@ -384,6 +534,11 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Ancestral Harmony",
     img: "/poojas/pitrishanti.jpeg",
     seoKeyword: "Pitra Dosh Shanti Tarpan Pandit Bangalore",
+    startingPrice: "₹4,100",
+    tiers: [
+      { name: "1 Pandit (With Samagri)", price: "₹4,100", benefit: "Pind Daan, Til Tarpan, and ancestral peace rituals with complete samagri included." },
+      { name: "3 Pandits (With Samagri)", price: "₹6,100", benefit: "Three Vedic Acharyas performing comprehensive Pitra Gayatri japa, Tarpan, and Havan." },
+    ],
   },
   {
     id: "pradosh-varat-udyapan",
@@ -397,6 +552,8 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Shiva Blessing",
     img: "/poojas/Pradosh varat udyapan.png",
     seoKeyword: "Pradosh Vrat Udyapan Pandit in Bangalore",
+    startingPrice: "₹2,500",
+    tiers: ANNAPRASHAN_TIERS,
   },
   {
     id: "ramayana-path",
@@ -410,6 +567,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Vedic Recitation",
     img: "/poojas/Ramayana path.png",
     seoKeyword: "Ramcharitmanas Akhand Path Acharya Bengaluru",
+    startingPrice: "Custom",
+    tiers: [
+      { name: "Custom Akhand Path", price: "As per Recommendation", benefit: "Yajman ke recommendation aur requirements ke anusaar tay hoga." },
+    ],
   },
   {
     id: "rudrabhishek-puja",
@@ -423,6 +584,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Mahadev Kripa",
     img: "/poojas/Rudraabhishek pooja.png",
     seoKeyword: "Rudrabhishek Puja Pandit in Bangalore Vedic Shambho",
+    startingPrice: "₹5,100",
+    tiers: [
+      { name: "Starting Package (With Puja Samagri)", price: "Starting ₹5,100", benefit: "Shuklayajurvediya Rudrashtadhyayi chanting and Shiva Hawan with core puja samagri included. Abhishek saman (milk, curd, ghee) yajman ko rakhna hoga." },
+    ],
   },
   {
     id: "santan-gopal",
@@ -436,6 +601,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Progeny Blessing",
     img: "/poojas/santan gopal jap and pooja.png",
     seoKeyword: "Santan Gopal Jap and Hawan Pandit Bangalore",
+    startingPrice: "₹6,100",
+    tiers: [
+      { name: "Starting Package", price: "Starting ₹6,100", benefit: "Phirse baat karne par yajman ke recommendations ke anusar final tay hoga." },
+    ],
   },
   {
     id: "satyanarayan-puja",
@@ -449,6 +618,12 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Peace & Prosperity",
     img: "/poojas/satyanarayan pooja.jpeg",
     seoKeyword: "Satyanarayan Katha Puja Pandit Bangalore North Indian",
+    startingPrice: "₹3,100",
+    tiers: [
+      { name: "1 Pandit (Without Samagri)", price: "₹3,100", benefit: "Complete 5-chapter Satyanarayan Katha in Hindi/Sanskrit, Kalash puja, and Havan." },
+      { name: "1 Pandit (With Samagri)", price: "₹4,100", benefit: "All puja and hawan samagri brought by the Acharya (prasad arranged by family)." },
+      { name: "2 Pandits", price: "₹5,100", benefit: "Two Acharyas for grand family events or post-Griha Pravesh celebrations." },
+    ],
   },
   {
     id: "sudarshan-anushthan",
@@ -462,6 +637,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Divine Protection",
     img: "/poojas/Sudarshan Anushthan.png",
     seoKeyword: "Sudarshan Homa Anushthan Purohit Bangalore",
+    startingPrice: "₹6,100",
+    tiers: [
+      { name: "Starting Package", price: "Starting ₹6,100", benefit: "Yajman se baat karne ke baad recommendations ke anusar." },
+    ],
   },
   {
     id: "sundarkand-path",
@@ -475,6 +654,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Hanuman Grace",
     img: "/poojas/Sundarkand path.png",
     seoKeyword: "Sundarkand Path Pandit in Bangalore Hanuman Chalisa Hawan",
+    startingPrice: "₹5,100",
+    tiers: [
+      { name: "Starting Package", price: "Starting ₹5,100", benefit: "Baat karne par recommendations ke anusar final dakshina tay hogi." },
+    ],
   },
   {
     id: "terahvin-shanti",
@@ -488,6 +671,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Universal Peace",
     img: "/poojas/terhvi sradhy.jpeg",
     seoKeyword: "Terahvin Shanti Hawan Shradh Pandit Bangalore",
+    startingPrice: "Custom",
+    tiers: [
+      { name: "Custom Terahvin Shradh", price: "On Consultation", benefit: "Acharya ji se baat karke family traditions ke anusaar tay hoga." },
+    ],
   },
   {
     id: "upnayan-sanskar",
@@ -501,6 +688,11 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Spiritual Rebirth",
     img: "/poojas/upnayan sanskar.jpeg",
     seoKeyword: "Janeu Sanskar Upanayana Purohit Bangalore",
+    startingPrice: "₹6,100",
+    tiers: [
+      { name: "1 Pandit (With Puja Samagri)", price: "₹6,100", benefit: "Sacred thread investiture, Gayatri Mantra Updesh, and Yagnopavit Havan with samagri included." },
+      { name: "2 Pandits", price: "₹7,100", benefit: "Two Acharyas guiding father and son through complete Vedic Upanayana rituals." },
+    ],
   },
   {
     id: "vahan-puja",
@@ -514,6 +706,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Protection & Safety",
     img: "/poojas/vahan pooja.jpeg",
     seoKeyword: "Vahan Puja Vehicle Blessing Pandit Bengaluru",
+    startingPrice: "₹2,100",
+    tiers: [
+      { name: "With Puja Samagri", price: "₹2,100", benefit: "Complete new car/bike Swastik tilak, coconut breaking, and safety blessing with full puja samagri." },
+    ],
   },
   {
     id: "vastu-shanti-puja",
@@ -527,6 +723,11 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Dosha Nivaran",
     img: "/poojas/vastu shanti.jpeg",
     seoKeyword: "Vastu Shanti Puja Pandit in Bangalore Dosha Nivaran",
+    startingPrice: "₹5,100",
+    tiers: [
+      { name: "1 Pandit (With Samagri)", price: "₹5,100", benefit: "Vastu Purush Mandal puja, Navagraha shanti, and directional energy balancing Havan." },
+      { name: "2 Pandits", price: "₹6,100", benefit: "Two Acharyas performing comprehensive Vastu Dosha Nivaran Havan." },
+    ],
   },
   {
     id: "vishnu-sahasranam",
@@ -540,6 +741,10 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Vishnu Upasana",
     img: "/poojas/Viahnu Sahsranam path.png",
     seoKeyword: "Vishnu Sahasranam Path Pandit Bangalore",
+    startingPrice: "Custom",
+    tiers: [
+      { name: "Custom Path & Hawan", price: "As per Sankalp", benefit: "Yajman ke sankalp aur recommendation ke anusar." },
+    ],
   },
   {
     id: "brihaspati-udyapan",
@@ -553,6 +758,8 @@ const RAW_PUJA_LIST: PujaItem[] = [
     tag: "Guru Blessing",
     img: "/poojas/Vrihaspati udyapan.png",
     seoKeyword: "Brihaspati Vrat Udyapan Pandit Bangalore",
+    startingPrice: "₹2,500",
+    tiers: ANNAPRASHAN_TIERS,
   },
 ];
 
@@ -725,7 +932,7 @@ export default function PujaInteractiveClient() {
       formData.pujaName === "Other Custom Vedic Ritual"
         ? formData.customPujaInput || "Custom Ritual"
         : formData.pujaName;
-    const msg = `Namaste PurohitSetu Team, I want to book a North Indian Hindi Vedic Pandit in Bengaluru.\n• Puja: ${finalName}\n• Language: ${formData.language}\n• Area: ${formData.area || "Bengaluru"}\n• Date: ${formData.date || "Please suggest Muhurat"}`;
+    const msg = `Namaste PurohitSetu Team, I want to book a North Indian Hindi Vedic Pandit in Bengaluru.\n• Puja: ${finalName}\n• Language: ${formData.language}\n• Area: ${formData.area || "Bengaluru"}\n• Date: ${formData.date || "Please suggest Muhurat"}\n(Note: Bina samasya ke seedha booking confirm karni hai aur final dakshina par baat karni hai.)`;
     window.open(`https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(msg)}`, "_blank");
   }, [formData]);
 
@@ -967,7 +1174,7 @@ export default function PujaInteractiveClient() {
             className="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-xs shadow transition flex items-center gap-1.5"
             aria-label="Direct WhatsApp Booking"
           >
-            <span>💬</span> WhatsApp Booking
+            <span>💬</span> WhatsApp Direct Booking
           </button>
         </div>
 
@@ -1044,7 +1251,7 @@ export default function PujaInteractiveClient() {
           <div>
             <span className="text-orange-700 font-extrabold uppercase tracking-widest text-[10px]">Sanatan Sanskar Directory</span>
             <h2 className="text-xl sm:text-2xl font-black text-slate-900 mt-0.5">
-              Hindi Vedic Pujas, Sanskars &amp; Hawan Ceremonies
+              Hindi Vedic Pujas, Transparent Pricing &amp; Packages
             </h2>
           </div>
           <button
@@ -1098,19 +1305,66 @@ export default function PujaInteractiveClient() {
                     <span className="text-[9px] font-extrabold text-amber-900 uppercase tracking-wider block mb-0.5">
                       📖 Scriptural Significance:
                     </span>
-                    <p className="text-[10px] text-slate-800 leading-relaxed line-clamp-3 italic">
+                    <p className="text-[10px] text-slate-800 leading-relaxed line-clamp-2 italic">
                       &quot;{puja.mahatva}&quot;
                     </p>
                   </div>
+
+                  {/* Pricing Tiers & Bargain Button */}
+                  <div className="space-y-2 mb-3 pt-2 border-t border-amber-100">
+                    <div className="flex justify-between items-center text-xs">
+                      <span className="font-bold text-slate-700">Starting Dakshina:</span>
+                      <span className="font-black text-orange-800 bg-orange-100 px-2 py-0.5 rounded">{puja.startingPrice}</span>
+                    </div>
+
+                    <div className="space-y-1.5 max-h-36 overflow-y-auto pr-1">
+                      {puja.tiers.map((tier, tIdx) => {
+                        const bargainMsg = encodeURIComponent(
+                          `Namaste Acharya ji, I want to book ${puja.name}.\nSelected Tier: ${tier.name} (${tier.price}).\nMujhe yeh puja book karni hai, kripya final dakshina aur muhurat par baat karke confirm karein.`
+                        );
+                        const bargainUrl = `https://wa.me/91${SUPPORT_PHONE}?text=${bargainMsg}`;
+
+                        return (
+                          <div key={tIdx} className="bg-[#FFFDF7] border border-amber-200 rounded-lg p-2 flex items-center justify-between gap-2">
+                            <div className="flex-1 min-w-0">
+                              <p className="text-[10px] font-bold text-slate-900 truncate">{tier.name}</p>
+                              <p className="text-[9px] text-slate-600 truncate">{tier.benefit}</p>
+                            </div>
+                            <div className="text-right shrink-0">
+                              <span className="text-[10px] font-black text-orange-700 block">{tier.price}</span>
+                              <a
+                                href={bargainUrl}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="inline-block mt-0.5 text-[9px] bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-2 py-0.5 rounded shadow-xs"
+                              >
+                                💬 Bargain / Book
+                              </a>
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
                 </div>
 
-                <button
-                  type="button"
-                  onClick={() => handleSelectPujaToBook(puja.name)}
-                  className="w-full py-2 rounded-xl font-bold text-xs bg-gradient-to-r from-orange-600 to-red-600 hover:from-orange-700 hover:to-red-700 text-white shadow-xs transition active:scale-95"
-                >
-                  Book Hindi Ritual Now →
-                </button>
+                <div className="space-y-1.5 pt-2 border-t border-amber-100">
+                  <button
+                    type="button"
+                    onClick={() => handleSelectPujaToBook(puja.name)}
+                    className="w-full py-2 rounded-xl font-bold text-xs bg-gradient-to-r from-orange-600 to-red-600 hover:from-orange-700 hover:to-red-700 text-white shadow-xs transition active:scale-95"
+                  >
+                    Select for Direct Booking ↓
+                  </button>
+                  <a
+                    href={`https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(`Namaste Acharya ji, mujhe ${puja.name} book karni hai. Sabhi price aur samagri details accept hain, kripya seedha booking confirm karein.`)}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="w-full block text-center py-1.5 rounded-xl font-bold text-[11px] bg-emerald-700 hover:bg-emerald-800 text-white shadow-xs transition"
+                  >
+                    💬 Direct WhatsApp Booking (All Accepted)
+                  </a>
+                </div>
               </div>
             </div>
           ))}
