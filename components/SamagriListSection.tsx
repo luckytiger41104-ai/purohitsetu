@@ -27,11 +27,13 @@ export default function SamagriListSection({
     return null;
   }
 
+  const getPdfFilename = () => {
+    return `${normalizedSlug}-samagri.pdf`;
+  };
+
   const formatShareText = () => {
-    const pdfFileName = normalizedSlug === "griha-pravesh-puja" 
-      ? "griha-pravesh-samagri.pdf" 
-      : "satyanarayan-pooja-samagri.pdf";
-    const pdfLink = `https://www.purohitsetu.in/${pdfFileName}`;
+    const pdfFilename = getPdfFilename();
+    const pdfLink = `https://www.purohitsetu.in/${pdfFilename}`;
 
     return `*🏛️ PUROHITSETU.IN - BENGALURU*\n*📋 ${samagriData.title}*\n\n📄 *Download Official Samagri PDF List:* \n${pdfLink}\n\n*Book Verified North Indian Hindi Pandit in ${locationName} (With/Without Samagri):*\n🌐 Web: https://www.purohitsetu.in\n📞 Call / WhatsApp: +91 ${SUPPORT_PHONE}`;
   };
@@ -52,13 +54,8 @@ export default function SamagriListSection({
   };
 
   const handleDownloadPDF = () => {
-    if (normalizedSlug === "satyanarayan-pooja") {
-      window.open("/satyanarayan-pooja-samagri.pdf", "_blank");
-    } else if (normalizedSlug === "griha-pravesh-puja") {
-      window.open("/griha-pravesh-samagri.pdf", "_blank");
-    } else {
-      window.print();
-    }
+    const pdfFilename = getPdfFilename();
+    window.open(`/${pdfFilename}`, "_blank");
   };
 
   const bookWithSamagriUrl = `https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(
