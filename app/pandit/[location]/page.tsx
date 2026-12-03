@@ -3,8 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
-
-
 interface LocalityDetails {
   name: string;
   nearby: string[];
@@ -22,8 +20,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "14+ Certified Acharyas",
     reachTime: "Within 30–45 Mins",
     popularApartments: ["Prestige Shantiniketan", "Brigade Cosmopolis", "Godrej United", "Assetz Marq"],
-    communityVibe: "Major IT corridor housing a large North Indian tech diaspora preferring authentic Bihari, UP & Maithili Vedic rituals.",
-    localSamagriNote: "Pure mango wood (Aam ki lakdi) and Ganga jal pre-arranged directly for high-rise apartment safety guidelines.",
+    communityVibe: "Major IT corridor housing a large North Indian tech diaspora in Bengaluru preferring authentic Bihari, UP & Maithili Vedic rituals.",
+    localSamagriNote: "Pure mango wood (Aam ki lakdi) and Ganga jal pre-arranged directly for high-rise apartment safety guidelines in Bengaluru.",
   },
   "hsr-layout": {
     name: "HSR Layout",
@@ -31,8 +29,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "11+ Certified Acharyas",
     reachTime: "Within 25–35 Mins",
     popularApartments: ["Sobha Classic", "Purva Vantage", "Salarpuria Serenity", "NCC Urban"],
-    communityVibe: "Vibrant residential hub with strong North Indian cultural associations hosting regular Satyanarayan Katha & Hawans.",
-    localSamagriNote: "Eco-friendly hawan kund setups customized for apartment balconies with low-smoke Vedic samidha.",
+    communityVibe: "Vibrant residential hub in Bengaluru with strong North Indian cultural associations hosting regular Satyanarayan Katha & Hawans.",
+    localSamagriNote: "Eco-friendly hawan kund setups customized for apartment balconies with low-smoke Vedic samidha across Bengaluru.",
   },
   koramangala: {
     name: "Koramangala",
@@ -40,8 +38,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "10+ Certified Acharyas",
     reachTime: "Within 20–30 Mins",
     popularApartments: ["Raheja Residency", "Adarsh Rhythm", "Prestige St. Johns", "Mantri Classic"],
-    communityVibe: "Central cosmopolitan locality with established families seeking traditional Gurukul-trained Purohits for Griha Pravesh & Sanskars.",
-    localSamagriNote: "Complete Shodashopachara dravyas sourced fresh on puja morning including lotus and durva.",
+    communityVibe: "Central cosmopolitan locality in Bengaluru with established families seeking traditional Gurukul-trained Purohits for Griha Pravesh & Sanskars.",
+    localSamagriNote: "Complete Shodashopachara dravyas sourced fresh on puja morning including lotus and durva for Bengaluru households.",
   },
   indiranagar: {
     name: "Indiranagar",
@@ -49,8 +47,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "8+ Certified Acharyas",
     reachTime: "Within 25–40 Mins",
     popularApartments: ["Defiance Horizon", "Prestige Acropolis", "Chaitanya Samarpan", "Gopalan Grandeur"],
-    communityVibe: "Prominent heritage and modern zone with executives looking for punctual, English and Hindi fluent Acharyas.",
-    localSamagriNote: "Customized muhurat consultations provided according to Yajman's specific Janma Nakshatra.",
+    communityVibe: "Prominent heritage and modern zone in Bengaluru with executives looking for punctual, English and Hindi fluent North Indian Acharyas.",
+    localSamagriNote: "Customized muhurat consultations provided according to Yajman's specific Janma Nakshatra for Bengaluru rituals.",
   },
   "electronic-city": {
     name: "Electronic City",
@@ -58,8 +56,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "12+ Certified Acharyas",
     reachTime: "Within 35–45 Mins",
     popularApartments: ["Ajmera Infinity", "Godrej E-City", "Salarpuria Sattva Greenage", "Prestige Sunrise Park"],
-    communityVibe: "Dense tech professional base requiring weekend Griha Pravesh and early morning Brahma Muhurat pujan.",
-    localSamagriNote: "Smoke-safe Vedic samagri kit prepared specifically conforming to automated fire alarm restrictions.",
+    communityVibe: "Dense tech professional base in Bengaluru requiring weekend Griha Pravesh and early morning Brahma Muhurat pujan.",
+    localSamagriNote: "Smoke-safe Vedic samagri kit prepared specifically conforming to automated fire alarm restrictions in Bengaluru high-rises.",
   },
   marathahalli: {
     name: "Marathahalli",
@@ -67,8 +65,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "15+ Certified Acharyas",
     reachTime: "Within 20–30 Mins",
     popularApartments: ["Purva Riviera", "Rohan Viti", "Sowparnika Flamenco", "Divyasree Republic of Whitefield"],
-    communityVibe: "High concentration of families from Bihar, Jharkhand, and UP seeking traditional Maithili and Bhojpuri purohits.",
-    localSamagriNote: "Full hawans conducted with pure cow ghee and authentic Navagraha samidha woods.",
+    communityVibe: "High concentration of families from Bihar, Jharkhand, and UP living in Bengaluru seeking traditional Maithili and Bhojpuri purohits.",
+    localSamagriNote: "Full hawans conducted with pure cow ghee and authentic Navagraha samidha woods across Bengaluru.",
   },
   "sarjapur-road": {
     name: "Sarjapur Road",
@@ -76,8 +74,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "13+ Certified Acharyas",
     reachTime: "Within 30–40 Mins",
     popularApartments: ["Prestige Lakeside Habitat", "Assetz 63 East", "Godrej 24", "SJR Parkway Homes"],
-    communityVibe: "Fast-expanding residential belt with newly handed over gated villas and high-rises requiring Vastu Shanti and Griha Pravesh.",
-    localSamagriNote: "Copper Hawan Kund and ceremonial brass utensils carried by our Purohits.",
+    communityVibe: "Fast-expanding residential belt in Bengaluru with newly handed over gated villas and high-rises requiring Vastu Shanti and Griha Pravesh.",
+    localSamagriNote: "Copper Hawan Kund and ceremonial brass utensils carried by our Purohits for Bengaluru clients.",
   },
   bellandur: {
     name: "Bellandur",
@@ -85,8 +83,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "9+ Certified Acharyas",
     reachTime: "Within 25–35 Mins",
     popularApartments: ["Sobha Jasmine", "Adarsh Palm Retreat", "DN Oxford", "Mantri Espana"],
-    communityVibe: "Lake-side IT families requesting authentic Hindi and Sanskrit chanting with crystal-clear explanation of mantras.",
-    localSamagriNote: "Hassle-free complete samagri service: flowers, sweets, fruits, and pure bilva leaves included on request.",
+    communityVibe: "Lake-side IT families in Bengaluru requesting authentic Hindi and Sanskrit chanting with crystal-clear explanation of mantras.",
+    localSamagriNote: "Hassle-free complete samagri service: flowers, sweets, fruits, and pure bilva leaves included on request in Bengaluru.",
   },
   "jp-nagar": {
     name: "JP Nagar",
@@ -94,8 +92,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "9+ Certified Acharyas",
     reachTime: "Within 25–35 Mins",
     popularApartments: ["Brigade Millennium", "Purva Coronation", "Sobha Opal", "Elita Promenade"],
-    communityVibe: "Serene south Bangalore zone with multi-lingual families seeking traditional Sanskars like Mundan and Janeu.",
-    localSamagriNote: "Traditional Vedic vidhi accompanied by precise planetary peace mantras.",
+    communityVibe: "Serene south Bengaluru zone with multi-lingual families seeking traditional Sanskars like Mundan and Janeu.",
+    localSamagriNote: "Traditional Vedic vidhi accompanied by precise planetary peace mantras for Bengaluru households.",
   },
   jayanagar: {
     name: "Jayanagar",
@@ -103,8 +101,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "8+ Certified Acharyas",
     reachTime: "Within 25–35 Mins",
     popularApartments: ["Jayanagar 4th Block Homes", "Brigade Petunia", "Prestige Botanique", "Mantri Flora"],
-    communityVibe: "Culturally rich community appreciating pure Sanskrit recitations and disciplined Gurukul traditions.",
-    localSamagriNote: "Complete authentic puja thali setup assistance provided on site.",
+    communityVibe: "Culturally rich community in Bengaluru appreciating pure Sanskrit recitations and disciplined Gurukul traditions.",
+    localSamagriNote: "Complete authentic puja thali setup assistance provided on site across Bengaluru.",
   },
   hebbal: {
     name: "Hebbal",
@@ -113,7 +111,7 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     reachTime: "Within 30–40 Mins",
     popularApartments: ["Godrej Woodsman Estate", "L&T Raintree Boulevard", "Prestige Misty Waters", "Brigade Caladium"],
     communityVibe: "North Bengaluru hub connecting Manyata tech park professionals seeking verified Purohits for prompt weekend rituals.",
-    localSamagriNote: "Certified Shastric hawan samagri supplied directly from authentic Varanasi vendors.",
+    localSamagriNote: "Certified Shastric hawan samagri supplied directly from authentic Varanasi vendors to Bengaluru residents.",
   },
   yelahanka: {
     name: "Yelahanka",
@@ -121,8 +119,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "7+ Certified Acharyas",
     reachTime: "Within 35–45 Mins",
     popularApartments: ["Prestige Garden Bay", "Purva Venezia", "NCC Urban Aster", "Godrej Avenues"],
-    communityVibe: "Spacious suburban gated societies with families hosting full-scale Navchandi and Rudrabhishek Hawans.",
-    localSamagriNote: "Full support for large community and villa premises hawan setups.",
+    communityVibe: "Spacious suburban gated societies in Bengaluru with families hosting full-scale Navchandi and Rudrabhishek Hawans.",
+    localSamagriNote: "Full support for large community and villa premises hawan setups across Bengaluru.",
   },
   "btm-layout": {
     name: "BTM Layout",
@@ -130,8 +128,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "10+ Certified Acharyas",
     reachTime: "Within 20–30 Mins",
     popularApartments: ["Umiya Oasis", "BTM Stage 2 Residences", "Salarpuria Sattva Melody", "Mantri Terrace"],
-    communityVibe: "Active hub with young couples organizing first Griha Pravesh, Vahan Puja, and Satyanarayan Kathas.",
-    localSamagriNote: "Quick availability for urgent muhurat dates and emergency pujan requests.",
+    communityVibe: "Active Bengaluru hub with young couples organizing first Griha Pravesh, Vahan Puja, and Satyanarayan Kathas.",
+    localSamagriNote: "Quick availability for urgent muhurat dates and emergency pujan requests throughout Bengaluru.",
   },
   "bannerghatta-road": {
     name: "Bannerghatta Road",
@@ -139,8 +137,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "8+ Certified Acharyas",
     reachTime: "Within 30–40 Mins",
     popularApartments: ["Mantri Pinnacle", "Valmark Apas", "Hulimavu Lake View Homes", "Purva Panorama"],
-    communityVibe: "Prominent residential belt preferring complete Shastric vidhi for Dosh Nivaran and Ancestral Shradh ceremonies.",
-    localSamagriNote: "Pavitra ganga jal and authentic kush grass mats provided for seated family sankalp.",
+    communityVibe: "Prominent residential belt in Bengaluru preferring complete Shastric vidhi for Dosh Nivaran and Ancestral Shradh ceremonies.",
+    localSamagriNote: "Pavitra ganga jal and authentic kush grass mats provided for seated family sankalp in Bengaluru.",
   },
   malleshwaram: {
     name: "Malleshwaram",
@@ -148,8 +146,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "7+ Certified Acharyas",
     reachTime: "Within 25–35 Mins",
     popularApartments: ["Salarpuria Sattva Luxuria", "Brigade Gateway", "Mantri Greens", "Renaissance Temple Bells"],
-    communityVibe: "Vedic heritage center where devotees seek deep spiritual accuracy and pure ritualistic discipline.",
-    localSamagriNote: "Traditional Vedic muhurat calculation provided complimentary with every booking.",
+    communityVibe: "Vedic heritage center in Bengaluru where devotees seek deep spiritual accuracy and pure ritualistic discipline.",
+    localSamagriNote: "Traditional Vedic muhurat calculation provided complimentary with every booking in Bengaluru.",
   },
   rajajinagar: {
     name: "Rajajinagar",
@@ -157,8 +155,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "8+ Certified Acharyas",
     reachTime: "Within 25–35 Mins",
     popularApartments: ["Phoenix One Bangalore West", "Sobha Indraprastha", "Brigade Gateway Annex", "Purva Sunflower"],
-    communityVibe: "Esteemed commercial and residential hub hosting festive Hawans, Vivah Sanskar, and Annaprashan ceremonies.",
-    localSamagriNote: "Complete copper Homa vessels and high-purity Ghee ensured for sacred fire rites.",
+    communityVibe: "Esteemed commercial and residential hub in Bengaluru hosting festive Hawans, Vivah Sanskar, and Annaprashan ceremonies.",
+    localSamagriNote: "Complete copper Homa vessels and high-purity Ghee ensured for sacred fire rites across Bengaluru.",
   },
   "kanakapura-road": {
     name: "Kanakapura Road",
@@ -166,8 +164,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "8+ Certified Acharyas",
     reachTime: "Within 35–45 Mins",
     popularApartments: ["Brigade Meadows", "Mantri Tranquil", "Godrej Eternity", "Purva Highland"],
-    communityVibe: "Quiet township developments with spiritual residents prioritizing authentic Vedic chanting and Meditation rituals.",
-    localSamagriNote: "Balcony-friendly portable hawan kunds with minimum smoke generation available.",
+    communityVibe: "Quiet township developments in Bengaluru with spiritual residents prioritizing authentic Vedic chanting and Meditation rituals.",
+    localSamagriNote: "Balcony-friendly portable hawan kunds with minimum smoke generation available across Bengaluru.",
   },
   "kr-puram": {
     name: "KR Puram",
@@ -175,8 +173,8 @@ const ALL_LOCALITIES: Record<string, LocalityDetails> = {
     panditCount: "11+ Certified Acharyas",
     reachTime: "Within 25–35 Mins",
     popularApartments: ["Salarpuria Sattva Celesta", "Monarch Aqua", "Brigade Buena Vista", "Pashmina Waterfront"],
-    communityVibe: "Crucial eastern residential nexus where North Indian migrants seek Hindi, Bihari, and Maithili Purohits.",
-    localSamagriNote: "Round-the-clock availability for auspicious Griha Pravesh muhurats including early dawn.",
+    communityVibe: "Crucial eastern residential nexus in Bengaluru where North Indian migrants seek Hindi, Bihari, and Maithili Purohits.",
+    localSamagriNote: "Round-the-clock availability for auspicious Griha Pravesh muhurats including early dawn across Bengaluru.",
   },
 };
 
@@ -240,8 +238,8 @@ export async function generateMetadata({
   if (!locData) return {};
 
   return {
-    title: `Hindi & North Indian Vedic Pandit in ${locData.name}, Bangalore (${locData.panditCount}) | PurohitSetu`,
-    description: `Book verified North Indian, Hindi, Bihari & Maithili Vedic Pandits in ${locData.name}, Bengaluru. ${locData.panditCount} available with ${locData.reachTime} reach time across ${locData.popularApartments.slice(0, 2).join(", ")}.`,
+    title: `Hindi & North Indian Vedic Pandit in ${locData.name}, Bengaluru (${locData.panditCount}) | PurohitSetu`,
+    description: `Book verified North Indian, Hindi, Bihari & Maithili Vedic Pandit in ${locData.name}, Bengaluru. ${locData.panditCount} available with ${locData.reachTime} reach time across ${locData.popularApartments.slice(0, 2).join(", ")}.`,
     alternates: {
       canonical: `https://www.purohitsetu.in/pandit/${resolvedParams.location}`,
     },
@@ -276,7 +274,7 @@ export default async function LocalityPage({
       {
         "@type": "ListItem",
         position: 2,
-        name: `Pandit in ${locData.name}`,
+        name: `Hindi Pandit in ${locData.name}, Bengaluru`,
         item: `https://www.purohitsetu.in/pandit/${slug}`,
       },
     ],
@@ -288,7 +286,7 @@ export default async function LocalityPage({
     name: `Hindi & North Indian Vedic Pandit in ${locData.name}, Bengaluru`,
     serviceType: "Hindu Vedic Puja & Hawan Services",
     provider: { "@id": "https://www.purohitsetu.in/#organization" },
-    areaServed: { "@type": "Place", name: `${locData.name}, Bengaluru` },
+    areaServed: { "@type": "Place", name: `${locData.name}, Bengaluru, Karnataka` },
     availableLanguage: ["Hindi", "Sanskrit", "Maithili", "Bhojpuri"],
   };
 
@@ -316,7 +314,7 @@ export default async function LocalityPage({
           <div className="flex items-center gap-2">
             <a
               href={`https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(
-                `Namaste, I want to book a Hindi Vedic Pandit in ${locData.name}, Bangalore.`
+                `Namaste, I want to book a North Indian Hindi Vedic Pandit in ${locData.name}, Bengaluru.`
               )}`}
               target="_blank"
               rel="noreferrer"
@@ -346,7 +344,7 @@ export default async function LocalityPage({
           </li>
           <li>/</li>
           <li className="font-semibold text-slate-900">
-            {locData.name}
+            Hindi Pandit in {locData.name}, Bengaluru
           </li>
         </ol>
       </nav>
@@ -355,7 +353,7 @@ export default async function LocalityPage({
       <section className="max-w-5xl mx-auto px-4 py-8 text-center">
         <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
           <span className="inline-block bg-orange-100 text-orange-950 border border-orange-300 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-            📍 {locData.panditCount} in {locData.name}
+            📍 {locData.panditCount} in {locData.name}, Bengaluru
           </span>
           <span className="inline-block bg-emerald-100 text-emerald-950 border border-emerald-300 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
             ⚡ Avg Reach: {locData.reachTime}
@@ -363,10 +361,10 @@ export default async function LocalityPage({
         </div>
 
         <h1 className="text-2xl sm:text-4xl font-black text-slate-900 leading-tight mb-3">
-          Hindi &amp; North Indian Vedic Pandit in <span className="text-orange-700">{locData.name}</span>, Bangalore
+          Hindi &amp; North Indian Vedic Pandit in <span className="text-orange-700">{locData.name}</span>, Bengaluru
         </h1>
         <p className="text-xs sm:text-sm text-slate-700 max-w-2xl mx-auto leading-relaxed mb-6">
-          {locData.communityVibe} Experienced Acharyas proficient exclusively in Hindi, Maithili, and Bhojpuri for all 39 Vedic rituals.
+          {locData.communityVibe} Experienced North Indian Acharyas proficient exclusively in Hindi, Maithili, and Bhojpuri for all 39 Vedic rituals across {locData.name}, Bengaluru.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-3">
@@ -374,7 +372,7 @@ export default async function LocalityPage({
             href={bookingUrlForArea}
             className="px-5 py-2.5 rounded-xl bg-orange-700 hover:bg-orange-800 text-white font-bold text-xs shadow transition"
           >
-            📅 Schedule Puja in {locData.name}
+            📅 Schedule Puja in {locData.name}, Bengaluru
           </Link>
           <a
             href={`tel:+91${SUPPORT_PHONE}`}
@@ -389,7 +387,7 @@ export default async function LocalityPage({
       <section className="max-w-5xl mx-auto px-4 mb-6">
         <div className="bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-5 shadow-xs">
           <h2 className="text-xs font-black uppercase tracking-wider text-orange-950 mb-3 flex items-center gap-1.5">
-            <span>🏛️</span> Local Service Footprint in {locData.name}
+            <span>🏛️</span> Local Service Footprint in {locData.name}, Bengaluru
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-700">
             <div>
@@ -417,9 +415,9 @@ export default async function LocalityPage({
         <div className="border-b border-amber-200 pb-2 mb-4 flex justify-between items-end">
           <div>
             <h2 className="text-lg font-black text-slate-900">
-              Hindi Vedic Ceremonies Conducted in {locData.name}
+              Hindi Vedic Ceremonies Conducted by North Indian Pandit in {locData.name}, Bengaluru
             </h2>
-            <p className="text-xs text-slate-600">All rituals performed with 100% Shastric vidhi and genuine hawan samagri.</p>
+            <p className="text-xs text-slate-600">All rituals performed with 100% Shastric vidhi and genuine hawan samagri in Bengaluru.</p>
           </div>
           <span className="text-xs font-bold text-orange-800 bg-orange-100 px-2.5 py-1 rounded-full">
             {ALL_PUJAS_LIST.length} Rituals Available
@@ -433,7 +431,7 @@ export default async function LocalityPage({
                 <span className="text-orange-600 font-bold text-sm block mb-1">🪔</span>
                 <h3 className="text-xs font-bold text-slate-900 mb-1">{ritual.title}</h3>
                 <p className="text-[10px] text-slate-600 leading-relaxed">
-                  Authentic sankalp, mantras, and hawan in {locData.name}.
+                  Authentic sankalp, mantras, and hawan in {locData.name}, Bengaluru.
                 </p>
               </div>
               <Link
@@ -450,10 +448,10 @@ export default async function LocalityPage({
       {/* CROSS-LINKING SILO: NEARBY LOCALITIES */}
       <section className="max-w-5xl mx-auto px-4 py-8 bg-amber-50/60 rounded-2xl border border-amber-200 my-6">
         <h3 className="text-xs font-extrabold text-orange-950 uppercase tracking-wider mb-2">
-          Also Serving Hindi Devotees Near {locData.name}
+          Also Serving Hindi Devotees Near {locData.name}, Bengaluru
         </h3>
         <p className="text-[11px] text-slate-600 mb-3">
-          Our verified North Indian Pandits travel to apartments and individual houses in adjacent zones:
+          Our verified North Indian Pandits travel to apartments and individual houses in adjacent Bengaluru zones:
         </p>
         <div className="flex flex-wrap gap-2">
           {locData.nearby.map((nearSlug) => {
@@ -464,7 +462,7 @@ export default async function LocalityPage({
                 href={`/pandit/${nearSlug}`}
                 className="text-xs bg-white border border-amber-300 text-slate-800 hover:bg-orange-700 hover:text-white px-3 py-1.5 rounded-lg transition font-medium"
               >
-                Hindi Pandit in {nearName}
+                Hindi Pandit in {nearName}, Bengaluru
               </Link>
             );
           })}
@@ -496,7 +494,7 @@ export default async function LocalityPage({
       {/* FOOTER */}
       <footer className="bg-gradient-to-r from-orange-800 via-amber-800 to-orange-900 text-white py-6 px-4 text-center text-xs mt-12">
         <p className="font-medium text-orange-100">
-          © 2026 PurohitSetu Bengaluru • North Indian Hindi &amp; Vedic Purohit Services in {locData.name}
+          © 2026 PurohitSetu Bengaluru • North Indian Hindi &amp; Vedic Purohit Services in {locData.name}, Bengaluru
         </p>
         <div className="mt-2 flex justify-center gap-3 text-[11px] text-orange-200">
           <Link href="/" className="hover:underline">Home</Link>
