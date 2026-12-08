@@ -243,8 +243,8 @@ export async function generateMetadata({
     : "";
 
   return {
-    title: `Book Verified North Indian Hindi Pandit for ${serviceTitle} in ${locData.name}, Bengaluru | PurohitSetu`,
-    description: `Book verified North Indian Hindi Vedic Pandit for ${serviceTitle} in ${locData.name}, Bengaluru.${priceSnippet} Serving ${locData.popularApartments.slice(0, 3).join(", ")} with ${locData.reachTime} reach time.`,
+    title: `North Indian Pandit in Bengaluru for ${serviceTitle} in ${locData.name} | PurohitSetu`,
+    description: `Book a North Indian Pandit in Bengaluru for ${serviceTitle} in ${locData.name}. Covers Satyanarayan Katha, Vahan Puja, Sundarkand Path, Antim Sanskar & Vivah Sanskar.${priceSnippet} Serving ${locData.popularApartments.slice(0, 3).join(", ")} with ${locData.reachTime} reach time.`,
     alternates: {
       canonical: `https://www.purohitsetu.in/pandit/${locKey}/${servKey}`,
     },
@@ -282,7 +282,7 @@ export default async function HyperlocalServicePage({
       {
         "@type": "ListItem",
         position: 2,
-        name: `Hindi Pandits in ${locData.name}, Bengaluru`,
+        name: `North Indian Pandit in Bengaluru (${locData.name})`,
         item: `https://www.purohitsetu.in/pandit/${locKey}`,
       },
       {
@@ -299,7 +299,7 @@ export default async function HyperlocalServicePage({
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: `North Indian Hindi Pandit for ${serviceTitle} in ${locData.name}, Bengaluru`,
+    name: `North Indian Pandit in Bengaluru for ${serviceTitle} in ${locData.name}`,
     serviceType: serviceTitle,
     provider: { "@id": "https://www.purohitsetu.in/#organization" },
     areaServed: { "@type": "Place", name: `${locData.name}, Bengaluru, Karnataka` },
@@ -323,18 +323,18 @@ export default async function HyperlocalServicePage({
         mainEntity: [
           {
             "@type": "Question",
-            name: `What is the Dakshina or cost for ${serviceTitle} in ${locData.name}, Bengaluru?`,
+            name: `What is the Dakshina or cost for ${serviceTitle} with a North Indian Pandit in Bengaluru (${locData.name})?`,
             acceptedAnswer: {
               "@type": "Answer",
-              text: `${serviceTitle} in ${locData.name}, Bengaluru starts from ${pricingInfo.startingPrice} and typically takes ${pricingInfo.duration}. Options are available both without samagri and with complete puja samagri brought by our North Indian Hindi Acharya in Bengaluru. Final Dakshina can be discussed directly with our Head Acharya.`,
+              text: `${serviceTitle} in ${locData.name}, Bengaluru starts from ${pricingInfo.startingPrice} and typically takes ${pricingInfo.duration}. Options are available both without samagri and with complete puja samagri brought by our North Indian Pandit in Bengaluru. Final Dakshina can be discussed directly with our Head Acharya.`,
             },
           },
           {
             "@type": "Question",
-            name: `Does the North Indian Pandit bring Puja Samagri in ${locData.name}, Bengaluru?`,
+            name: `Does the North Indian Pandit in Bengaluru bring Puja Samagri for ${serviceTitle}, Satyanarayan Katha, Vahan Puja, Sundarkand Path, Antim Sanskar, or Vivah Sanskar in ${locData.name}?`,
             acceptedAnswer: {
               "@type": "Answer",
-              text: `Yes, PurohitSetu offers both 'Without Samagri' and 'With Samagri' packages in ${locData.name}, Bengaluru. ${locData.localSamagriNote}`,
+              text: `Yes, PurohitSetu offers both 'Without Samagri' and 'With Samagri' packages in ${locData.name}, Bengaluru for ${serviceTitle}, Satyanarayan Katha, Vahan Puja, Sundarkand Path, Antim Sanskar, and Vivah Sanskar. ${locData.localSamagriNote}`,
             },
           },
         ],
@@ -365,7 +365,7 @@ export default async function HyperlocalServicePage({
           <div className="flex items-center gap-2">
             <a
               href={`https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(
-                `Namaste, I want to book North Indian Hindi Pandit for ${serviceTitle} in ${locData.name}, Bengaluru.`
+                `Namaste, I want to book a North Indian Pandit in Bengaluru for ${serviceTitle} in ${locData.name}.`
               )}`}
               target="_blank"
               rel="noreferrer"
@@ -392,7 +392,7 @@ export default async function HyperlocalServicePage({
           <li>/</li>
           <li>
             <Link href={`/pandit/${locKey}`} className="hover:text-orange-700">
-              Hindi Pandits in {locData.name}, Bengaluru
+              North Indian Pandit in Bengaluru ({locData.name})
             </Link>
           </li>
           <li>/</li>
@@ -406,7 +406,7 @@ export default async function HyperlocalServicePage({
       <section className="max-w-5xl mx-auto px-4 py-8 text-center">
         <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
           <span className="inline-block bg-orange-100 text-orange-950 border border-orange-300 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-            🚩 North Indian Hindi Pandit in {locData.name}, Bengaluru
+            🚩 North Indian Pandit in Bengaluru • {locData.name}
           </span>
           <span className="inline-block bg-amber-100 text-amber-950 border border-amber-300 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
             👥 {locData.panditCount}
@@ -419,10 +419,10 @@ export default async function HyperlocalServicePage({
         </div>
 
         <h1 className="text-2xl sm:text-4xl font-black text-slate-900 leading-tight mb-3">
-          Book Verified North Indian Hindi Pandit for <span className="text-orange-700">{serviceTitle}</span> in {locData.name}, Bengaluru
+          North Indian Pandit in Bengaluru for <span className="text-orange-700">{serviceTitle}</span> in {locData.name}
         </h1>
         <p className="text-xs sm:text-sm text-slate-700 max-w-2xl mx-auto leading-relaxed mb-6">
-          Experienced North Indian, Hindi, Maithili &amp; Bhojpuri speaking Vedic Acharyas for authentic {serviceTitle} rituals across {locData.name}, Bengaluru. 100% Shastric Vidhi, verified Hawan Samagri kit, and flexible Dakshina consultation.
+          Book a North Indian Pandit in Bengaluru for {serviceTitle} as well as Satyanarayan Katha, Vahan Puja, Sundarkand Path, Antim Sanskar, and Vivah Sanskar across {locData.name}, Bengaluru. 100% Shastric Vidhi, verified Hawan Samagri kit, and flexible Dakshina consultation.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-3">
@@ -448,7 +448,7 @@ export default async function HyperlocalServicePage({
             <div className="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-amber-100">
               <div>
                 <h2 className="text-base sm:text-lg font-black text-slate-900">
-                  🪔 North Indian Pandit Dakshina &amp; Packages for {serviceTitle} in {locData.name}, Bengaluru
+                  🪔 North Indian Pandit in Bengaluru Dakshina &amp; Packages for {serviceTitle} in {locData.name}
                 </h2>
                 <p className="text-[11px] text-slate-600">
                   Typical Ritual Duration: <strong>{pricingInfo.duration}</strong> • Starting Dakshina: <strong>{pricingInfo.startingPrice}</strong>
@@ -462,7 +462,7 @@ export default async function HyperlocalServicePage({
             <div className="space-y-3">
               {pricingInfo.tiers.map((tier, idx) => {
                 const whatsappMsg = encodeURIComponent(
-                  `Namaste Acharya ji, I want to book North Indian Hindi Pandit for ${serviceTitle} in ${locData.name}, Bengaluru.\nSelected Package: ${tier.name} (${tier.price}).\nPlease share muhurat availability and finalize Dakshina.`
+                  `Namaste Acharya ji, I want to book a North Indian Pandit in Bengaluru for ${serviceTitle} in ${locData.name}.\nSelected Package: ${tier.name} (${tier.price}).\nPlease share muhurat availability and finalize Dakshina.`
                 );
                 const whatsappHref = `https://wa.me/91${SUPPORT_PHONE}?text=${whatsappMsg}`;
 
@@ -509,7 +509,7 @@ export default async function HyperlocalServicePage({
               </p>
               <a
                 href={`https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(
-                  `Namaste Acharya ji, I want to discuss custom Dakshina and details for North Indian Pandit for ${serviceTitle} in ${locData.name}, Bengaluru.`
+                  `Namaste Acharya ji, I want to discuss custom Dakshina and details for North Indian Pandit in Bengaluru for ${serviceTitle} in ${locData.name}.`
                 )}`}
                 target="_blank"
                 rel="noreferrer"
@@ -536,7 +536,7 @@ export default async function HyperlocalServicePage({
             ))}
           </div>
           <p className="text-[11px] text-slate-600 leading-relaxed">
-            <strong>Transit &amp; Protocol:</strong> {locData.localSamagriNote} North Indian Hindi Acharyas arrive {locData.reachTime.toLowerCase()} across Bengaluru with fully inspected Vedic herbs.
+            <strong>Transit &amp; Protocol:</strong> {locData.localSamagriNote} North Indian Pandit in Bengaluru arrives {locData.reachTime.toLowerCase()} with fully inspected Vedic herbs.
           </p>
         </div>
       </section>
@@ -545,10 +545,10 @@ export default async function HyperlocalServicePage({
       <section className="max-w-5xl mx-auto px-4 py-4">
         <div className="bg-white rounded-2xl border border-amber-200 p-5 shadow-sm space-y-3">
           <h3 className="text-base font-black text-slate-900">
-            Key Highlights of North Indian Pandit for {serviceTitle} in {locData.name}, Bengaluru
+            Key Highlights of North Indian Pandit in Bengaluru for {serviceTitle} in {locData.name}
           </h3>
           <ul className="text-xs text-slate-700 space-y-2 list-disc list-inside leading-relaxed">
-            <li>Conducted strictly according to Vedic scriptures by Gurukul-trained North Indian Hindi Acharyas in Bengaluru.</li>
+            <li>Conducted strictly according to Vedic scriptures by Gurukul-trained North Indian Pandit in Bengaluru for {serviceTitle}, Satyanarayan Katha, Vahan Puja, Sundarkand Path, Antim Sanskar, and Vivah Sanskar.</li>
             <li>Customized muhurat calculation based on your family&apos;s Nakshatra and Rashi in Bengaluru.</li>
             <li>Complete Hawan wood (Mango), Gangajal, Navagraha samidha, and pure desi cow ghee provided upon request.</li>
             <li>Available exclusively in Hindi, Sanskrit, Maithili, and Bhojpuri with clear mantra explanation.</li>
@@ -562,7 +562,7 @@ export default async function HyperlocalServicePage({
           {serviceTitle} in Nearby Bengaluru Localities:
         </h3>
         <p className="text-[11px] text-slate-600 mb-3">
-          Our North Indian Hindi Pandits travel across neighboring Bengaluru residential areas:
+          Our North Indian Pandit in Bengaluru travels across neighboring residential areas:
         </p>
         <div className="flex flex-wrap gap-2">
           {locData.nearby.map((nearSlug) => {
@@ -583,7 +583,7 @@ export default async function HyperlocalServicePage({
       {/* CROSS-LINKING SILO: ALL 39 PUJAS IN SAME LOCALITY */}
       <section className="max-w-5xl mx-auto px-4 py-6">
         <h3 className="text-xs font-extrabold text-slate-800 uppercase tracking-wider mb-2">
-          Other Auspicious Hindi Pujas Conducted by North Indian Pandit in {locData.name}, Bengaluru:
+          Other Auspicious Hindi Pujas Conducted by North Indian Pandit in Bengaluru ({locData.name}):
         </h3>
         <div className="flex flex-wrap gap-2">
           {Object.entries(SERVICE_NAMES).map(([sKey, sTitle]) => (
@@ -605,7 +605,7 @@ export default async function HyperlocalServicePage({
       {/* FOOTER */}
       <footer className="bg-gradient-to-r from-orange-800 via-amber-800 to-orange-900 text-white py-6 px-4 text-center text-xs mt-12">
         <p className="font-medium text-orange-100">
-          © 2026 PurohitSetu Bengaluru • North Indian Hindi Pandit for {serviceTitle} in {locData.name}, Bengaluru
+          © 2026 PurohitSetu Bengaluru • North Indian Pandit in Bengaluru for {serviceTitle} in {locData.name}
         </p>
         <div className="mt-2 flex justify-center gap-3 text-[11px] text-orange-200">
           <Link href="/" className="hover:underline">Home</Link>

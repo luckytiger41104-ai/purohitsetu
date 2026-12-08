@@ -22,7 +22,7 @@ export default function HomePage() {
       <div className="sticky top-0 z-40 w-full shadow-xs bg-white">
         <div className="bg-gradient-to-r from-red-800 via-orange-700 to-amber-800 text-white text-[11px] sm:text-xs py-1.5 px-3 text-center">
           <p className="font-semibold">
-            🚩 <strong>Exclusively North Indian Hindi Pandits in Bangalore:</strong> Hindi, Maithili, Bhojpuri &amp; Sanskrit Acharyas
+            🚩 <strong>North Indian Pandit in Bengaluru:</strong> Hindi, Maithili, Bhojpuri &amp; Sanskrit Vedic Acharyas
           </p>
         </div>
 
@@ -36,7 +36,7 @@ export default function HomePage() {
                 Purohit<span className="text-orange-700">Setu</span>
               </span>
               <span className="text-[10px] bg-amber-100 text-amber-950 font-bold px-1.5 py-0.5 rounded-full border border-amber-300 ml-1">
-                📍 Bangalore (Hindi)
+                📍 Bengaluru (Hindi)
               </span>
             </div>
             <a
@@ -53,18 +53,18 @@ export default function HomePage() {
       <section id="home-section" className="bg-[#FFF8EE] pt-8 pb-6 px-4 text-center border-b border-amber-200">
         <div className="max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-1.5 bg-orange-100 text-orange-950 border border-orange-300 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider mb-4 shadow-xs">
-            <span>🪔</span> Only North Indian &amp; Hindi Pandits in Bangalore
+            <span>🪔</span> North Indian Pandit in Bengaluru • Hindi &amp; Vedic Acharyas
           </div>
 
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-slate-900 leading-tight mb-3 tracking-tight">
-            Book Verified North Indian &amp; Hindi Pandits in Bangalore <br />
+            North Indian Pandit in Bengaluru for Vedic Rituals <br />
             <span className="text-orange-700">
-              For Griha Pravesh, Vivah, Satyanarayan &amp; Hawan Rituals
+              Griha Pravesh, Vivah Sanskar, Satyanarayan Katha, Vahan Puja &amp; Sundarkand Path
             </span>
           </h1>
 
           <p className="text-slate-700 text-xs sm:text-base max-w-2xl mx-auto leading-relaxed font-normal">
-            Currently serving devout families exclusively with experienced North Indian, Hindi, Maithili, and Bhojpuri speaking Vedic Purohits across Bengaluru. 100% Shastric Vidhi &amp; certified Samagri kits.
+            Book a North Indian Pandit in Bengaluru for Griha Pravesh, Vivah Sanskar, Satyanarayan Katha, Vahan Puja, Sundarkand Path, Antim Sanskar, and Hawan across Bengaluru. Experienced Hindi, Maithili, and Bhojpuri speaking Vedic Purohits with 100% Shastric Vidhi &amp; Samagri support.
           </p>
         </div>
       </section>

@@ -80,14 +80,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "annaprashan",
     name: "Annaprashan Sanskar (First Rice Feeding)",
     category: "Life Sanskars",
-    desc: "Sacred rite of introducing first cooked solid grain nourishment to the infant with Vedic chanting and honey-curd tasting in Bengaluru.",
+    desc: "Sacred rite of introducing first cooked solid grain nourishment to the infant with Vedic chanting and honey-curd tasting with a North Indian Pandit in Bengaluru.",
     mahatva: "Invokes Goddess Annapurna and Lord Vishnu for digestive vigor, holistic physical vitality, and noble cognitive development.",
     duration: "2 Hours",
     rating: "4.9",
     conductedCount: "1,120+",
     tag: "Child Milestone",
     img: "/poojas/annaprasan sanskar pooja.png",
-    seoKeyword: "Annaprashan Pandit Bengaluru First Feeding Ceremony",
+    seoKeyword: "North Indian Pandit in Bengaluru Annaprashan First Feeding Ceremony",
     startingPrice: "₹2,500",
     slug: "annaprasan-sanskar-pooja",
     tiers: ANNAPRASHAN_TIERS,
@@ -96,14 +96,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "antim-sanskar",
     name: "Antim Sanskar (Antyesti Last Rites)",
     category: "Antim Sanskar & Shradh",
-    desc: "Solemn scriptural cremation and Vedic transition rites strictly conducted in accordance with ancient Garuda Purana ordinances in Bengaluru.",
+    desc: "Solemn scriptural cremation and Vedic transition rites conducted by a North Indian Pandit in Bengaluru in accordance with ancient Garuda Purana ordinances.",
     mahatva: "Assists the departed soul in traversing toward higher realms peacefully while ensuring spiritual decontamination and solace for grieving kins.",
     duration: "As Prescribed",
     rating: "5.0",
     conductedCount: "580+",
     tag: "Sacred Final Journey",
     img: "/poojas/antaimsanskar.jpeg",
-    seoKeyword: "Antim Sanskar Last Rites North Indian Pandit Bengaluru Cremation Rites",
+    seoKeyword: "North Indian Pandit in Bengaluru Antim Sanskar Last Rites Cremation Rites",
     startingPrice: "₹1,100 (Combo) / ₹6,100",
     slug: "antim-sanskar",
     tiers: [
@@ -123,14 +123,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "bagalamukhi-anushthan",
     name: "Bagalamukhi Anushthan & Hawan",
     category: "Anushthan & Sadhana",
-    desc: "Vedic invocation of Goddess Peetambara utilizing yellow turmeric oblations, protective mantras, and fierce evil-quelling rites in Bengaluru.",
+    desc: "Vedic invocation of Goddess Peetambara by a North Indian Pandit in Bengaluru utilizing yellow turmeric oblations, protective mantras, and fierce evil-quelling rites.",
     mahatva: "Paralyzes enemy hostility, ensures triumph in complex litigations, and erects an impenetrable shield against malicious planetary strikes.",
     duration: "4 - 5 Hours",
     rating: "5.0",
     conductedCount: "310+",
     tag: "Enemy Victory",
     img: "/poojas/Bagulamukhi Anushthan.png",
-    seoKeyword: "Bagalamukhi Anushthan Hawan North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Bagalamukhi Anushthan Hawan Acharya",
     startingPrice: "₹5,000",
     slug: "bagulamukhi-anushthan",
     tiers: [
@@ -150,14 +150,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "bhoomi-pooja",
     name: "Bhoomi Pooja & Foundation Consecration",
     category: "Life Sanskars",
-    desc: "Sacred earth veneration invoking Mother Earth, Varun Dev, and Vastu Purusha prior to site excavation or construction commencement in Bengaluru.",
+    desc: "Sacred earth veneration invoking Mother Earth, Varun Dev, and Vastu Purusha with a North Indian Pandit in Bengaluru prior to site excavation or construction.",
     mahatva: "Seeks maternal forgiveness for geological excavation, subdues subterranean negative forces, and guarantees safe, accident-free construction.",
     duration: "2 - 2.5 Hours",
     rating: "4.9",
     conductedCount: "540+",
     tag: "Construction Milestone",
     img: "/poojas/Bhoomi Pooja.png",
-    seoKeyword: "Bhoomi Pooja North Indian Pandit in Bengaluru Foundation Ceremony",
+    seoKeyword: "North Indian Pandit in Bengaluru Bhoomi Pooja Foundation Ceremony",
     startingPrice: "₹3,500",
     slug: "bhoomi-pooja",
     tiers: [
@@ -170,14 +170,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "birthday-aayushya",
     name: "Birthday Ayushya Hawan & Blessing",
     category: "Life Sanskars",
-    desc: "Traditional birthday consecration invoking Markandeya Rishi and Chiranjeevi deities for robust vitality and disease defense in Bengaluru.",
+    desc: "Traditional birthday consecration with a North Indian Pandit in Bengaluru invoking Markandeya Rishi and Chiranjeevi deities for robust vitality and disease defense.",
     mahatva: "Neutralizes annual planetary transitions (Varshaphala doshas), infusing cellular strength, cognitive brightness, and longevity.",
     duration: "2 Hours",
     rating: "4.9",
     conductedCount: "1,450+",
     tag: "Longevity & Health",
     img: "/poojas/birthday.jpeg",
-    seoKeyword: "Ayushya Hawan Birthday Puja North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Ayushya Hawan Birthday Puja",
     startingPrice: "₹3,100",
     slug: "birthday-ayushya-hawan",
     tiers: [
@@ -190,14 +190,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "dhanteras-puja",
     name: "Dhanteras & Lord Dhanvantari Puja",
     category: "Festivals",
-    desc: "Invocation of Lord Dhanvantari and Lord Kubera for physical rejuvenation, protection against chronic illness, and commercial wealth in Bengaluru.",
+    desc: "Invocation of Lord Dhanvantari and Lord Kubera with a North Indian Pandit in Bengaluru for physical rejuvenation, health protection, and commercial wealth.",
     mahatva: "Blesses the family with therapeutic healing grace, shields against untimely mortality, and anchors stable material resources.",
     duration: "2 Hours",
     rating: "4.8",
     conductedCount: "1,140+",
     tag: "Health & Wealth",
     img: "/poojas/dhanteras pooja.jpeg",
-    seoKeyword: "Dhanteras Dhanvantari Puja North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Dhanteras Dhanvantari Puja",
     startingPrice: "₹4,500",
     slug: "dhanteras-pooja",
     tiers: [
@@ -210,14 +210,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "diwali-puja",
     name: "Diwali Maha Lakshmi-Ganesh Pujan",
     category: "Festivals",
-    desc: "Complete Shodashopachara Lakshmi-Ganesh adoration featuring account-book sanctification, Kuber yantra worship, and Vedic aarti in Bengaluru.",
+    desc: "Complete Shodashopachara Lakshmi-Ganesh adoration with a North Indian Pandit in Bengaluru featuring account-book sanctification, Kuber yantra worship, and Vedic aarti.",
     mahatva: "Welcomes permanent prosperity into domestic and commercial spaces while dispelling debt, stagnation, and darkness.",
     duration: "2 - 3 Hours",
     rating: "5.0",
     conductedCount: "2,980+",
     tag: "Festival of Lights",
     img: "/poojas/diwali pooja.jpeg",
-    seoKeyword: "Diwali Lakshmi Ganesh Pujan North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Diwali Lakshmi Ganesh Pujan",
     startingPrice: "₹4,500",
     slug: "diwali-pooja",
     tiers: [
@@ -230,14 +230,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "durga-saptashati",
     name: "Durga Saptashati Path & Pujan",
     category: "Festivals",
-    desc: "Flawless recitation of the 700 sacred shlokas from Markandeya Purana along with Kavach, Argala, and Kilak stotras for divine protection in Bengaluru.",
+    desc: "Flawless recitation of the 700 sacred shlokas from Markandeya Purana by a North Indian Pandit in Bengaluru along with Kavach, Argala, and Kilak stotras.",
     mahatva: "Destroys acute adversity, neutralizes invisible evil eyes, and draws the unreserved protective grace of Supreme Mother Mahamaya.",
     duration: "4 - 5 Hours",
     rating: "4.9",
     conductedCount: "670+",
     tag: "Shakti Upasana",
     img: "/poojas/durgasaptsati.jpeg",
-    seoKeyword: "Durga Saptashati Path North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Durga Saptashati Path",
     startingPrice: "Custom",
     slug: "durgasaptsati-path",
     tiers: [
@@ -248,14 +248,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "ekadashi-udyapan",
     name: "Ekadashi Vrat Udyapan Ceremony",
     category: "Vrat & Path",
-    desc: "Formal culmination of the 24/26 fortnightly Ekadashi vows per Haribhaktivilasa with Brahmana feeding and golden Tulsi archana in Bengaluru.",
+    desc: "Formal culmination of Ekadashi vows with a North Indian Pandit in Bengaluru per Haribhaktivilasa with Brahmana feeding and golden Tulsi archana.",
     mahatva: "Eliminates past spiritual demerits, multiplies the transcendental rewards of fasting, and secures profound inner liberation.",
     duration: "3 Hours",
     rating: "5.0",
     conductedCount: "410+",
     tag: "Vishnu Param Vrat",
     img: "/poojas/Ekadashi udyapan.png",
-    seoKeyword: "Ekadashi Vrat Udyapan North Indian Purohit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Ekadashi Vrat Udyapan Purohit",
     startingPrice: "₹2,500",
     slug: "ekadashi-udyapan",
     tiers: ANNAPRASHAN_TIERS,
@@ -264,14 +264,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "engagement-sagai",
     name: "Engagement (Sagai) & Ring Ceremony",
     category: "Life Sanskars",
-    desc: "Pre-nuptial Vedic celebration marking formal matrimonial commitment with Tilak, Lagna Patrika reading, and family blessings in Bengaluru.",
+    desc: "Pre-nuptial Vedic celebration with a North Indian Pandit in Bengaluru marking formal matrimonial commitment with Tilak, Lagna Patrika reading, and blessings.",
     mahatva: "Harmonizes astral temperaments of both families and lays an auspicious foundation for an obstacle-free future marriage.",
     duration: "2 Hours",
     rating: "4.8",
     conductedCount: "710+",
     tag: "Pre-Wedding",
     img: "/poojas/engement pooja.jpeg",
-    seoKeyword: "Sagai Engagement North Indian Pandit in Bengaluru Hindi Purohit",
+    seoKeyword: "North Indian Pandit in Bengaluru Sagai Engagement Hindi Purohit",
     startingPrice: "₹5,100",
     slug: "engagement-pooja",
     tiers: [
@@ -283,14 +283,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "gandmool-shanti",
     name: "Gandmool Nakshatra Shanti Pooja",
     category: "Dosh Nivaran",
-    desc: "Remedial Shastric ceremony for births under Ashwini, Ashlesha, Magha, Jyeshtha, Moola, or Revati using 27 sacred waters and herbs in Bengaluru.",
+    desc: "Remedial Shastric ceremony with a North Indian Pandit in Bengaluru for births under Gandmool nakshatras using 27 sacred waters and herbs.",
     mahatva: "Pacifies inauspicious planetary forces, safeguarding child and parents from psychological distress and physical vulnerability.",
     duration: "3 - 3.5 Hours",
     rating: "4.9",
     conductedCount: "730+",
     tag: "Nakshatra Shanti",
     img: "/poojas/Gandmool Nakshatra shanti Pooja.png",
-    seoKeyword: "Gandmool Shanti Puja North Indian Pandit in Bengaluru 27 Nakshatra",
+    seoKeyword: "North Indian Pandit in Bengaluru Gandmool Shanti Puja 27 Nakshatra",
     startingPrice: "₹6,100",
     slug: "gandmool-nakshatra-shanti-pooja",
     tiers: [
@@ -303,14 +303,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "godh-bharai",
     name: "Godh Bharai / Seemantam Blessing",
     category: "Life Sanskars",
-    desc: "Reverential Vedic baby shower bestowing health, spiritual tranquility, and protective aura upon expectant mother and fetus in Bengaluru.",
+    desc: "Reverential Vedic baby shower with a North Indian Pandit in Bengaluru bestowing health, spiritual tranquility, and protective aura upon expectant mother and child.",
     mahatva: "Surrounds the womb with auspicious vibrations, shielding the child from negativity and ensuring safe, comfortable childbirth.",
     duration: "2 - 3 Hours",
     rating: "4.9",
     conductedCount: "820+",
     tag: "Maternal Blessing",
     img: "/poojas/godbharai pooja.jpeg",
-    seoKeyword: "Godh Bharai Baby Shower North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Godh Bharai Baby Shower",
     startingPrice: "₹2,500",
     slug: "godh-bharai-pooja",
     tiers: ANNAPRASHAN_TIERS,
@@ -319,14 +319,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "griha-pravesh-puja",
     name: "Griha Pravesh & Vastu Shanti Puja",
     category: "Life Sanskars",
-    desc: "Consecration of a newly built residence or flat with Vastu devata invocation, Navagraha homa, milk boiling, and Ganapati puja in Bengaluru.",
+    desc: "Consecration of a newly built residence or flat with a North Indian Pandit in Bengaluru featuring Vastu devata invocation, Navagraha homa, milk boiling, and Ganapati puja.",
     mahatva: "Dispels residual construction flaws, pacifies cardinal directions, and installs lasting tranquility, health, and wealth in the home.",
     duration: "3 - 3.5 Hours",
     rating: "4.9",
     conductedCount: "3,120+",
     tag: "Most Auspicious",
     img: "/poojas/griha pravesh.jpeg",
-    seoKeyword: "Griha Pravesh North Indian Pandit in Bengaluru Housewarming Puja",
+    seoKeyword: "North Indian Pandit in Bengaluru Griha Pravesh Housewarming Puja",
     startingPrice: "₹6,100",
     slug: "griha-pravesh-puja",
     tiers: [
@@ -339,14 +339,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "kaal-sarp",
     name: "Kaal Sarp Dosh Nivaran Hawan",
     category: "Dosh Nivaran",
-    desc: "Scriptural Rahu-Ketu pacification ritual using consecrated silver Nag-Nagin yantra, Sarpa Suktam ahutis, and planetary oblations in Bengaluru.",
+    desc: "Scriptural Rahu-Ketu pacification ritual with a North Indian Pandit in Bengaluru using consecrated silver Nag-Nagin yantra, Sarpa Suktam ahutis, and oblations.",
     mahatva: "Dissolves persistent impediments in career, marital life, and health caused by planetary entrapment between the lunar nodes.",
     duration: "3 - 4 Hours",
     rating: "4.9",
     conductedCount: "1,210+",
     tag: "Dosha Shanti",
     img: "/poojas/kaalsarp dosh pooja.jpeg",
-    seoKeyword: "Kaal Sarp Dosh Nivaran Puja Bengaluru North Indian Pandit",
+    seoKeyword: "North Indian Pandit in Bengaluru Kaal Sarp Dosh Nivaran Puja",
     startingPrice: "₹5,000",
     slug: "kaal-sarp-dosh-pooja",
     tiers: [
@@ -358,14 +358,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "karnavedha",
     name: "Karnavedha Sanskar (Ear Piercing)",
     category: "Life Sanskars",
-    desc: "Traditional Vedic ear-lobe piercing ceremony performed with mantra chanting for systemic harmony and auditory wellness in Bengaluru.",
+    desc: "Traditional Vedic ear-lobe piercing ceremony with a North Indian Pandit in Bengaluru performed with mantra chanting for systemic harmony and wellness.",
     mahatva: "Harmonizes acupuncture meridians, sharpens memory and hearing, and fulfills scriptural bodily purification sacraments.",
     duration: "1.5 Hours",
     rating: "4.7",
     conductedCount: "350+",
     tag: "Health & Sanskar",
     img: "/poojas/karnbhed sanskar.jpeg",
-    seoKeyword: "Karnavedha Sanskar North Indian Pandit Ji Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Karnavedha Sanskar",
     startingPrice: "₹2,500",
     slug: "karnabhed-sanskar",
     tiers: ANNAPRASHAN_TIERS,
@@ -374,14 +374,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "mangal-dosh",
     name: "Mangal Dosh Shanti & Hawan",
     category: "Dosh Nivaran",
-    desc: "Mars pacification honoring Lord Angaraka with red coral archana and shastriya ahutis to overcome marital discord in Bengaluru.",
+    desc: "Mars pacification honoring Lord Angaraka with a North Indian Pandit in Bengaluru using red coral archana and shastriya ahutis to overcome marital discord.",
     mahatva: "Subdues aggressive Martian heat, dispels matrimonial obstacles, and fosters enduring understanding between spouses.",
     duration: "2.5 Hours",
     rating: "4.8",
     conductedCount: "1,450+",
     tag: "Manglik Relief",
     img: "/poojas/mangaldosh.jpeg",
-    seoKeyword: "Mangal Dosh Shanti Hawan North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Mangal Dosh Shanti Hawan",
     startingPrice: "₹5,000",
     slug: "mangal-dosh-shanti",
     tiers: [
@@ -393,14 +393,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "mangalvari-udyapan",
     name: "Mangalvari Vrat Udyapan Ceremony",
     category: "Vrat & Path",
-    desc: "Conclusion ceremony for Tuesday vows honoring Lord Hanuman with vermillion, modak offerings, and consecrated ahutis in Bengaluru.",
+    desc: "Conclusion ceremony for Tuesday vows with a North Indian Pandit in Bengaluru honoring Lord Hanuman with vermillion, modak offerings, and consecrated ahutis.",
     mahatva: "Eliminates blood ailments, pacifies property conflicts, and instills profound fearless courage and victory over obstacles.",
     duration: "2 Hours",
     rating: "4.8",
     conductedCount: "390+",
     tag: "Sankat Mochan",
     img: "/poojas/Mangalvari udyapan.png",
-    seoKeyword: "Mangalwar Vrat Udyapan North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Mangalwar Vrat Udyapan",
     startingPrice: "₹2,500",
     slug: "mangalvari-udyapan",
     tiers: ANNAPRASHAN_TIERS,
@@ -409,14 +409,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "manglik-dosh-shanti",
     name: "Manglik Dosh Shanti Pooja",
     category: "Dosh Nivaran",
-    desc: "Extensive planetary remedy balancing Mars placement in 1st, 4th, 7th, 8th, or 12th house with Navagraha peace rituals in Bengaluru.",
+    desc: "Extensive planetary remedy with a North Indian Pandit in Bengaluru balancing Mars placement with Navagraha peace rituals and hawan.",
     mahatva: "Prevents marital delays, transforms disruptive planetary tendencies into harmony, and preserves life partnership longevity.",
     duration: "2.5 Hours",
     rating: "4.9",
     conductedCount: "860+",
     tag: "Manglik Rectification",
     img: "/poojas/Manglik dosh shanti pooja.png",
-    seoKeyword: "Manglik Dosh Puja in Bengaluru North Indian Pandit",
+    seoKeyword: "North Indian Pandit in Bengaluru Manglik Dosh Puja",
     startingPrice: "₹5,000",
     slug: "manglik-dosh-shanti-pooja",
     tiers: [
@@ -428,14 +428,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "vivah-sanskar",
     name: "Marriage (Vedic Vivah Sanskar)",
     category: "Life Sanskars",
-    desc: "Solemn traditional wedding incorporating Kanyadaan, Saptapadi (Seven Vows), Mangalsutra Dharan, and sacred Vivah Hawan in Bengaluru.",
+    desc: "Solemn traditional Vivah Sanskar wedding with a North Indian Pandit in Bengaluru incorporating Kanyadaan, Saptapadi (Seven Vows), Mangalsutra Dharan, and Vivah Hawan.",
     mahatva: "Scriptural convergence of two souls for Dharma, Artha, Kama, and Moksha, establishing lifelong matrimonial unity.",
     duration: "Full Ritual",
     rating: "5.0",
     conductedCount: "890+",
     tag: "Sacred Matrimony",
     img: "/poojas/marriage ppoja.jpeg",
-    seoKeyword: "Vedic Vivah Marriage North Indian Pandit in Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Vedic Vivah Sanskar Marriage",
     startingPrice: "₹11,000",
     slug: "marriage-pooja",
     tiers: [
@@ -447,14 +447,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "mundan-sanskar",
     name: "Mundan Sanskar (Chudakarana Ceremony)",
     category: "Life Sanskars",
-    desc: "Sacred tonsure rite removing prenatal hair to purge karmic remnants and stimulate robust neural and hair follicles in Bengaluru.",
+    desc: "Sacred tonsure rite with a North Indian Pandit in Bengaluru removing prenatal hair to purge karmic remnants and stimulate vitality.",
     mahatva: "Purifies past life impressions, cools the brain center, and bestows longevity, sharp intellectual acumen, and health.",
     duration: "2 Hours",
     rating: "4.8",
     conductedCount: "980+",
     tag: "Purification Rite",
     img: "/poojas/mundan sanskar.jpeg",
-    seoKeyword: "Mundan Sanskar North Indian Pandit in Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Mundan Sanskar Chudakarana",
     startingPrice: "₹2,500",
     slug: "mundan-sanskar",
     tiers: ANNAPRASHAN_TIERS,
@@ -463,14 +463,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "murti-pranpratistha",
     name: "Murti Pranapratishtha & Temple Consecration",
     category: "Life Sanskars",
-    desc: "Sacred infusion of cosmic divine life-force (Prana) into deity idols per Vedic Agama texts utilizing Shodashopachara puja in Bengaluru.",
+    desc: "Sacred infusion of cosmic divine life-force (Prana) into deity idols by a North Indian Pandit in Bengaluru per Vedic Agama texts utilizing Shodashopachara puja.",
     mahatva: "Transforms metal or stone forms into living divine embodiments, making household or temple altars fountains of spiritual energy.",
     duration: "3 - 4 Hours",
     rating: "5.0",
     conductedCount: "260+",
     tag: "Consecration Rite",
     img: "/poojas/Murti  pranpratistha.png",
-    seoKeyword: "Murti Pranpratistha North Indian Pandit Bengaluru Temple Consecration",
+    seoKeyword: "North Indian Pandit in Bengaluru Murti Pranpratistha Temple Consecration",
     startingPrice: "Custom",
     slug: "murti-pranpratistha",
     tiers: [
@@ -481,14 +481,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "namkaran-sanskar",
     name: "Namkaran Sanskar (Naming Ceremony)",
     category: "Life Sanskars",
-    desc: "Vedic ceremony conferring a meaningful, astrology-aligned name based on the infant's birth Nakshatra quarter and ascendant in Bengaluru.",
+    desc: "Vedic ceremony with a North Indian Pandit in Bengaluru conferring a meaningful, astrology-aligned name based on the infant's birth Nakshatra and ascendant.",
     mahatva: "Awakens auspicious identity resonance, strengthens vital destiny paths, and invokes divine protection from family deities.",
     duration: "1.5 - 2 Hours",
     rating: "4.9",
     conductedCount: "780+",
     tag: "Child Milestone",
     img: "/poojas/Namkaran sanskar.png",
-    seoKeyword: "Namkaran Sanskar North Indian Pandit in Bengaluru Naming Ceremony",
+    seoKeyword: "North Indian Pandit in Bengaluru Namkaran Sanskar Naming Ceremony",
     startingPrice: "₹2,500",
     slug: "namkaran-sanskar",
     tiers: ANNAPRASHAN_TIERS,
@@ -497,14 +497,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "namsanskar-alternate",
     name: "Namkaran Sanskar Special Vidhi",
     category: "Life Sanskars",
-    desc: "Elaborate naming sacrament with planetary propitiation, Ayushya Suktam recitation, and ancestral Gotra invocation in Bengaluru.",
+    desc: "Elaborate naming sacrament with a North Indian Pandit in Bengaluru featuring planetary propitiation, Ayushya Suktam recitation, and ancestral Gotra invocation.",
     mahatva: "Infuses the child with planetary harmony and social respect, creating an auspicious vibrational shield for life.",
     duration: "2 Hours",
     rating: "4.9",
     conductedCount: "430+",
     tag: "Special Vedic Rite",
     img: "/poojas/namsanskar.jpeg",
-    seoKeyword: "Vedic Namkaran Sanskar Ceremony Bengaluru North Indian Pandit",
+    seoKeyword: "North Indian Pandit in Bengaluru Vedic Namkaran Sanskar Ceremony",
     startingPrice: "₹3,100",
     slug: "namsanskar-special",
     tiers: [
@@ -517,14 +517,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "navchandi-yagya",
     name: "Navchandi Mahayagya & Hawan",
     category: "Anushthan & Sadhana",
-    desc: "Sacrificial fire yagya invoking Goddess Durga with complete Saptashati paths, 1008 ahutis, and extensive environmental purification in Bengaluru.",
+    desc: "Sacrificial fire yagya with a North Indian Pandit in Bengaluru invoking Goddess Durga with complete Saptashati paths, 1008 ahutis, and purification.",
     mahatva: "Wipes out acute family tribulations, nullifies dark negative energies, and showers all-encompassing peace and triumph.",
     duration: "5 Hours",
     rating: "5.0",
     conductedCount: "310+",
     tag: "Grand Anushthan",
     img: "/poojas/navchandi hawan.jpeg",
-    seoKeyword: "Navchandi Mahayagya Hawan North Indian Acharya Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Navchandi Mahayagya Hawan Acharya",
     startingPrice: "₹6,100",
     slug: "navchandi-hawan",
     tiers: [
@@ -536,14 +536,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "navratri-puja",
     name: "Navratri Ghatasthapana & Devi Pujan",
     category: "Festivals",
-    desc: "Holy Kalash establishment on Pratipada followed by continuous Akhand Jyot setup, daily Durga aradhana, and Kanya pujan in Bengaluru.",
+    desc: "Holy Kalash establishment with a North Indian Pandit in Bengaluru on Pratipada followed by Akhand Jyot setup, daily Durga aradhana, and Kanya pujan.",
     mahatva: "Attracts the cosmic maternal presence of the Nine Durgas, cleansing residential aura and quelling ancestral grievances.",
     duration: "3 Hours",
     rating: "5.0",
     conductedCount: "1,890+",
     tag: "Navratri Special",
     img: "/poojas/navratri pooja.jpeg",
-    seoKeyword: "Navratri Ghatasthapana North Indian Pandit Bengaluru Durga Puja",
+    seoKeyword: "North Indian Pandit in Bengaluru Navratri Ghatasthapana Durga Puja",
     startingPrice: "₹4,100",
     slug: "navratri-pooja",
     tiers: [
@@ -554,14 +554,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "pitra-dosh",
     name: "Pitra Dosh Shanti & Tarpan Puja",
     category: "Dosh Nivaran",
-    desc: "Solemn propitiation of ancestors via Til-Tarpan, Pinda Daan prayers, and Garuda Purana rituals for ancestral contentment in Bengaluru.",
+    desc: "Solemn propitiation of ancestors with a North Indian Pandit in Bengaluru via Til-Tarpan, Pinda Daan prayers, and Garuda Purana rituals.",
     mahatva: "Relieves departed ancestors of unrest, unlocks hindered generational growth, and eliminates recurring familial hardships.",
     duration: "3 Hours",
     rating: "4.9",
     conductedCount: "1,320+",
     tag: "Ancestral Harmony",
     img: "/poojas/pitrishanti.jpeg",
-    seoKeyword: "Pitra Dosh Shanti Tarpan North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Pitra Dosh Shanti Tarpan",
     startingPrice: "₹4,100",
     slug: "pitra-dosh-shanti",
     tiers: [
@@ -573,14 +573,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "pradosh-varat-udyapan",
     name: "Pradosh Vrat Udyapan & Shiva Pujan",
     category: "Vrat & Path",
-    desc: "Sacred completion rituals for the Trayodashi Pradosh vow honoring Lord Shiva and Mother Parvati during twilight Sandhya in Bengaluru.",
+    desc: "Sacred completion rituals with a North Indian Pandit in Bengaluru for Trayodashi Pradosh vow honoring Lord Shiva and Mother Parvati.",
     mahatva: "Fosters prompt relief from debt, protects against sudden mishaps, and guarantees lasting mental peace and longevity.",
     duration: "2.5 Hours",
     rating: "4.9",
     conductedCount: "480+",
     tag: "Shiva Blessing",
     img: "/poojas/Pradosh varat udyapan.png",
-    seoKeyword: "Pradosh Vrat Udyapan North Indian Pandit in Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Pradosh Vrat Udyapan",
     startingPrice: "₹2,500",
     slug: "pradosh-varat-udyapan",
     tiers: ANNAPRASHAN_TIERS,
@@ -589,14 +589,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "ramayana-path",
     name: "Ramayana (Ramcharitmanas) Akhand Path",
     category: "Vrat & Path",
-    desc: "Continuous devotion-infused recitation of Goswami Tulsidas's epic describing Lord Rama's virtuous life and noble victories in Bengaluru.",
+    desc: "Continuous devotion-infused recitation of Ramcharitmanas by a North Indian Pandit in Bengaluru describing Lord Rama's virtuous life and triumphs.",
     mahatva: "Elevates household energy, cleanses moral ambience, and fosters righteousness, mutual affection, and auspicious fortune.",
     duration: "Custom / Full Day",
     rating: "5.0",
     conductedCount: "340+",
     tag: "Vedic Recitation",
     img: "/poojas/Ramayana path.png",
-    seoKeyword: "Ramcharitmanas Akhand Path North Indian Acharya Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Ramcharitmanas Akhand Path Acharya",
     startingPrice: "Custom",
     slug: "ramayana-path",
     tiers: [
@@ -607,14 +607,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "rudrabhishek-puja",
     name: "Rudrabhishek Pooja & Shiva Hawan",
     category: "Dosh Nivaran",
-    desc: "Ceremonial bathing of Shiva Lingam using 11 consecrated dravyas accompanied by Sri Rudram and Chamakam chanting in Bengaluru.",
+    desc: "Ceremonial bathing of Shiva Lingam with a North Indian Pandit in Bengaluru using 11 consecrated dravyas accompanied by Sri Rudram and Chamakam chanting.",
     mahatva: "Annihilates chronic health afflictions, alleviates planetary grief, and grants supreme inner silence and material well-being.",
     duration: "2.5 - 3 Hours",
     rating: "5.0",
     conductedCount: "2,210+",
     tag: "Mahadev Kripa",
     img: "/poojas/Rudraabhishek pooja.png",
-    seoKeyword: "Rudrabhishek Puja North Indian Pandit in Bengaluru Vedic Shambho",
+    seoKeyword: "North Indian Pandit in Bengaluru Rudrabhishek Puja Vedic Shambho",
     startingPrice: "₹5,100",
     slug: "rudrabhishek-pooja",
     tiers: [
@@ -625,14 +625,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "santan-gopal",
     name: "Santan Gopal Japa, Hawan & Pooja",
     category: "Anushthan & Sadhana",
-    desc: "Vedic invocation of Bal Gopal featuring targeted mantra repetition and hawan for prospective parents longing for children in Bengaluru.",
+    desc: "Vedic invocation of Bal Gopal with a North Indian Pandit in Bengaluru featuring targeted mantra repetition and hawan for prospective parents.",
     mahatva: "Eliminates biological, psychological, and astrological impediments to childbirth, blessing families with noble, healthy offspring.",
     duration: "3 - 4 Hours",
     rating: "5.0",
     conductedCount: "680+",
     tag: "Progeny Blessing",
     img: "/poojas/santan gopal jap and pooja.png",
-    seoKeyword: "Santan Gopal Jap and Hawan North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Santan Gopal Jap and Hawan",
     startingPrice: "₹6,100",
     slug: "santan-gopal-jap-and-pooja",
     tiers: [
@@ -643,14 +643,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "satyanarayan-puja",
     name: "Satyanarayan Bhagwan Katha & Puja",
     category: "Vrat & Path",
-    desc: "Sacred storytelling, panchamrit offering, and hawan dedicated to Lord Vishnu for family joy and righteous triumphs in Bengaluru.",
+    desc: "Sacred Satyanarayan Katha storytelling, panchamrit offering, and hawan with a North Indian Pandit in Bengaluru dedicated to Lord Vishnu.",
     mahatva: "Promotes truth, eradicates chronic hurdles, resolves marital strains, and fills the residence with spiritual abundance.",
     duration: "2 - 2.5 Hours",
     rating: "4.9",
     conductedCount: "2,450+",
     tag: "Peace & Prosperity",
     img: "/poojas/satyanarayan pooja.jpeg",
-    seoKeyword: "Satyanarayan Katha Puja North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Satyanarayan Katha Puja",
     startingPrice: "₹3,100",
     slug: "satyanarayan-pooja",
     tiers: [
@@ -663,14 +663,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "sudarshan-anushthan",
     name: "Sudarshan Homa & Maha Anushthan",
     category: "Anushthan & Sadhana",
-    desc: "Invocation of Lord Vishnu's infallible discus (Sudarshan Chakra) to dismantle psychic hostility, curses, and unseen blockages in Bengaluru.",
+    desc: "Invocation of Lord Vishnu's Sudarshan Chakra with a North Indian Pandit in Bengaluru to dismantle psychic hostility, curses, and unseen blockages.",
     mahatva: "Forms a resilient divine armor around family and business, neutralizing toxic jealousy and shielding overall vitality.",
     duration: "3 Hours",
     rating: "5.0",
     conductedCount: "420+",
     tag: "Divine Protection",
     img: "/poojas/Sudarshan Anushthan.png",
-    seoKeyword: "Sudarshan Homa Anushthan North Indian Purohit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Sudarshan Homa Anushthan Purohit",
     startingPrice: "₹6,100",
     slug: "sudarshan-anushthan",
     tiers: [
@@ -681,14 +681,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "sundarkand-path",
     name: "Sundarkand Recitation & Hawan",
     category: "Vrat & Path",
-    desc: "Spirited devotional chanting of Sundarkand with Hanuman Chalisa and Sankat Mochan stotra to awaken faith and grit in Bengaluru.",
+    desc: "Spirited devotional Sundarkand path recitation with a North Indian Pandit in Bengaluru including Hanuman Chalisa and Sankat Mochan stotra.",
     mahatva: "Wards off chronic anxieties, protects against malevolent spirits, and turns seemingly impossible difficulties into victories.",
     duration: "2.5 - 3 Hours",
     rating: "5.0",
     conductedCount: "1,670+",
     tag: "Hanuman Grace",
     img: "/poojas/Sundarkand path.png",
-    seoKeyword: "Sundarkand Path North Indian Pandit in Bengaluru Hanuman Chalisa Hawan",
+    seoKeyword: "North Indian Pandit in Bengaluru Sundarkand Path Hanuman Chalisa Hawan",
     startingPrice: "₹5,100",
     slug: "sundarkand-path",
     tiers: [
@@ -699,14 +699,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "terahvin-shanti",
     name: "Terahvin (13th Day) Shanti Shradh Ceremony",
     category: "Antim Sanskar & Shradh",
-    desc: "Culmination ceremony concluding mourning periods with Shanti Hawan, Brahmana Bhojan, and family re-purification in Bengaluru.",
+    desc: "Culmination ceremony with a North Indian Pandit in Bengaluru concluding mourning periods with Shanti Hawan, Brahmana Bhojan, and re-purification.",
     mahatva: "Concludes ashaucha impurity, guides the soul to peaceful transcendence, and reinstates spiritual sanctity in the residence.",
     duration: "3 Hours",
     rating: "4.9",
     conductedCount: "820+",
     tag: "Universal Peace",
     img: "/poojas/terhvi sradhy.jpeg",
-    seoKeyword: "Terahvin Shanti Hawan Shradh North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Terahvin Shanti Hawan Shradh",
     startingPrice: "Custom",
     slug: "terahvin-shanti-shradh",
     tiers: [
@@ -717,14 +717,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "upnayan-sanskar",
     name: "Upanayana (Janeu) Sanskar Ceremony",
     category: "Life Sanskars",
-    desc: "Sacred thread investiture initiating young youth into Brahmacharya discipline, Vedic study, and daily Gayatri meditation in Bengaluru.",
+    desc: "Sacred thread investiture with a North Indian Pandit in Bengaluru initiating young youth into Brahmacharya discipline, Vedic study, and Gayatri meditation.",
     mahatva: "Represents spiritual rebirth (Dvija), awakening inner spiritual discernment, concentration, and deep scriptural comprehension.",
     duration: "4 - 5 Hours",
     rating: "4.9",
     conductedCount: "430+",
     tag: "Spiritual Rebirth",
     img: "/poojas/upnayan sanskar.jpeg",
-    seoKeyword: "Janeu Sanskar Upanayana North Indian Purohit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Janeu Sanskar Upanayana Purohit",
     startingPrice: "₹6,100",
     slug: "upnayan-sanskar",
     tiers: [
@@ -736,14 +736,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "vahan-puja",
     name: "Vahan Puja (Vehicle Blessing Ceremony)",
     category: "Life Sanskars",
-    desc: "Sacred consecration for new vehicles with Lord Ganesha invocation, Navagraha blessings, and Ayushya mantras in Bengaluru.",
+    desc: "Sacred Vahan Puja consecration for new vehicles with a North Indian Pandit in Bengaluru including Lord Ganesha invocation, Navagraha blessings, and mantras.",
     mahatva: "Eliminates negative astral influences, prevents road accidents, and blesses travelers with safe, prosperous journeys.",
     duration: "45 Mins - 1 Hour",
     rating: "4.9",
     conductedCount: "1,620+",
     tag: "Protection & Safety",
     img: "/poojas/vahan pooja.jpeg",
-    seoKeyword: "Vahan Puja Vehicle Blessing North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Vahan Puja Vehicle Blessing",
     startingPrice: "₹2,100",
     slug: "vahan-pooja",
     tiers: [
@@ -754,14 +754,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "vastu-shanti-puja",
     name: "Vastu Shanti & Dosha Nivaran Puja",
     category: "Dosh Nivaran",
-    desc: "Vedic ceremony and hawan reconciling spatial directions, directional deities, and subduing structural imbalances in Bengaluru.",
+    desc: "Vedic ceremony and hawan with a North Indian Pandit in Bengaluru reconciling spatial directions, directional deities, and structural imbalances.",
     mahatva: "Restores elemental balance without destructive civil demolition, cultivating positive vibration, peace, and commercial progress.",
     duration: "2.5 - 3 Hours",
     rating: "4.9",
     conductedCount: "1,890+",
     tag: "Dosha Nivaran",
     img: "/poojas/vastu shanti.jpeg",
-    seoKeyword: "Vastu Shanti Puja North Indian Pandit in Bengaluru Dosha Nivaran",
+    seoKeyword: "North Indian Pandit in Bengaluru Vastu Shanti Puja Dosha Nivaran",
     startingPrice: "₹5,100",
     slug: "vastu-shanti-pooja",
     tiers: [
@@ -773,14 +773,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "vishnu-sahasranam",
     name: "Vishnu Sahasranama Path & Hawan",
     category: "Vrat & Path",
-    desc: "Recitation of the thousand divine names of Supreme Lord Vishnu with sacred Tulsi leaves and consecrated oblations in Bengaluru.",
+    desc: "Recitation of the thousand divine names of Lord Vishnu with a North Indian Pandit in Bengaluru using sacred Tulsi leaves and consecrated oblations.",
     mahatva: "Pacifies all adverse planetary afflictions, dissolves karmic debts, relieves mental stress, and brings spiritual serenity.",
     duration: "2 Hours",
     rating: "4.9",
     conductedCount: "520+",
     tag: "Vishnu Upasana",
     img: "/poojas/Viahnu Sahsranam path.png",
-    seoKeyword: "Vishnu Sahasranam Path North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Vishnu Sahasranam Path",
     startingPrice: "Custom",
     slug: "vishnu-sahasranam-path",
     tiers: [
@@ -791,14 +791,14 @@ const RAW_PUJA_LIST: PujaItem[] = [
     id: "brihaspati-udyapan",
     name: "Vrihaspati (Jupiter) Vrat Udyapan",
     category: "Vrat & Path",
-    desc: "Conclusion of Thursday Guru fasting vow utilizing yellow blossoms, Gram pulse offerings, and Navagraha oblations in Bengaluru.",
+    desc: "Conclusion of Thursday Guru fasting vow with a North Indian Pandit in Bengaluru utilizing yellow blossoms, Gram pulse offerings, and Navagraha oblations.",
     mahatva: "Overcomes matrimonial delays, improves academic and intellectual growth, and attracts the benevolent grace of Devaguru Brihaspati.",
     duration: "2 - 2.5 Hours",
     rating: "4.9",
     conductedCount: "640+",
     tag: "Guru Blessing",
     img: "/poojas/Vrihaspati udyapan.png",
-    seoKeyword: "Brihaspati Vrat Udyapan North Indian Pandit Bengaluru",
+    seoKeyword: "North Indian Pandit in Bengaluru Brihaspati Vrat Udyapan",
     startingPrice: "₹2,500",
     slug: "vrihaspati-udyapan",
     tiers: ANNAPRASHAN_TIERS,
@@ -816,16 +816,17 @@ const CATEGORIES = [
 ];
 
 const CLICKABLE_SEO_KEYWORDS = [
+  { title: "North Indian Pandit in Bengaluru", url: "/#booking-section" },
   { title: "North Indian Pandit in Whitefield", url: "/pandit/whitefield" },
   { title: "Hindi Pandit in HSR Layout", url: "/pandit/hsr-layout" },
   { title: "Bihari Pandit in Koramangala", url: "/pandit/koramangala" },
   { title: "Maithili Pandit in Marathahalli", url: "/pandit/marathahalli" },
   { title: "Griha Pravesh Puja in Whitefield", url: "/pandit/whitefield/griha-pravesh-puja" },
-  { title: "Satyanarayan Puja in HSR Layout", url: "/pandit/hsr-layout/satyanarayan-pooja" },
-  { title: "Vedic Vivah Pandit in Koramangala", url: "/pandit/koramangala/marriage-pooja" },
+  { title: "Satyanarayan Katha in HSR Layout", url: "/pandit/hsr-layout/satyanarayan-pooja" },
+  { title: "Vivah Sanskar Pandit in Koramangala", url: "/pandit/koramangala/marriage-pooja" },
   { title: "Vastu Shanti Puja in Indiranagar", url: "/pandit/indiranagar/vastu-shanti-pooja" },
   { title: "Rudrabhishek Puja in Electronic City", url: "/pandit/electronic-city/rudrabhishek-pooja" },
-  { title: "Bhoomi Puja Pandit in Sarjapur Road", url: "/pandit/sarjapur-road/bhoomi-pooja" },
+  { title: "Bhoomi Pooja Pandit in Sarjapur Road", url: "/pandit/sarjapur-road/bhoomi-pooja" },
   { title: "Mundan Sanskar in Marathahalli", url: "/pandit/marathahalli/mundan-sanskar" },
   { title: "Janeu Sanskar in Bellandur", url: "/pandit/bellandur/upnayan-sanskar" },
   { title: "Kaal Sarp Dosh Hawan in JP Nagar", url: "/pandit/jp-nagar/kaal-sarp-dosh-pooja" },
@@ -986,7 +987,7 @@ export default function PujaInteractiveClient() {
       formData.pujaName === "Other Custom Vedic Ritual"
         ? formData.customPujaInput || "Custom Ritual"
         : formData.pujaName;
-    const msg = `Namaste PurohitSetu Team, I want to book a North Indian Hindi Vedic Pandit in Bengaluru.\n• Puja: ${finalName}\n• Language: ${formData.language}\n• Area: ${formData.area || "Bengaluru"}\n• Date: ${formData.date || "Please suggest Muhurat"}\n(Note: Bina samasya ke seedha booking confirm karni hai aur final dakshina par baat karni hai.)`;
+    const msg = `Namaste PurohitSetu Team, I want to book a North Indian Pandit in Bengaluru.\n• Puja: ${finalName}\n• Language: ${formData.language}\n• Area: ${formData.area || "Bengaluru"}\n• Date: ${formData.date || "Please suggest Muhurat"}\n(Note: Bina samasya ke seedha booking confirm karni hai aur final dakshina par baat karni hai.)`;
     window.open(`https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(msg)}`, "_blank");
   }, [formData]);
 
@@ -1021,7 +1022,7 @@ export default function PujaInteractiveClient() {
 
       setStatusMsg({
         type: "success",
-        text: "Booking request confirmed successfully! A verified North Indian Hindi Acharya in Bengaluru will reach out to you shortly.",
+        text: "Booking request confirmed successfully! A verified North Indian Pandit in Bengaluru will reach out to you shortly.",
       });
 
       setFormData({
@@ -1257,7 +1258,7 @@ export default function PujaInteractiveClient() {
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-1 mb-2 text-center sm:text-left">
             <span className="text-[11px] font-extrabold text-orange-950 uppercase tracking-wider flex items-center gap-1">
-              <span>📍</span> North Indian Hindi Pandit Coverage Across Bengaluru Zones:
+              <span>📍</span> North Indian Pandit in Bengaluru Coverage Across Zones:
             </span>
             <span className="text-[10px] text-slate-600 font-medium">Click any area for local purohits in Bengaluru</span>
           </div>
@@ -1270,7 +1271,7 @@ export default function PujaInteractiveClient() {
                   href={`/pandit/${slug}`}
                   className="text-[10px] font-semibold bg-white hover:bg-orange-700 hover:text-white text-slate-800 px-2.5 py-1 rounded border border-amber-300 transition inline-block"
                 >
-                  Hindi Pandit in {loc}, Bengaluru
+                  North Indian Pandit in {loc}, Bengaluru
                 </Link>
               );
             })}
@@ -1283,7 +1284,7 @@ export default function PujaInteractiveClient() {
           <div>
             <span className="text-orange-700 font-extrabold uppercase tracking-widest text-[10px]">Sanatan Sanskar Directory in Bengaluru</span>
             <h2 className="text-xl sm:text-2xl font-black text-slate-900 mt-0.5">
-              North Indian Hindi Vedic Pujas, Transparent Pricing &amp; Packages in Bengaluru
+              North Indian Pandit in Bengaluru — Vedic Pujas, Transparent Pricing &amp; Packages
             </h2>
           </div>
           <button
@@ -1352,7 +1353,7 @@ export default function PujaInteractiveClient() {
                     <div className="space-y-1.5 max-h-36 overflow-y-auto pr-1">
                       {puja.tiers.map((tier, tIdx) => {
                         const bargainMsg = encodeURIComponent(
-                          `Namaste Acharya ji, I want to book North Indian Hindi Pandit for ${puja.name} in Bengaluru.\nSelected Tier: ${tier.name} (${tier.price}).\nMujhe yeh puja book karni hai, kripya final dakshina aur muhurat par baat karke confirm karein.`
+                          `Namaste Acharya ji, I want to book a North Indian Pandit in Bengaluru for ${puja.name}.\nSelected Tier: ${tier.name} (${tier.price}).\nMujhe yeh puja book karni hai, kripya final dakshina aur muhurat par baat karke confirm karein.`
                         );
                         const bargainUrl = `https://wa.me/91${SUPPORT_PHONE}?text=${bargainMsg}`;
 
@@ -1398,7 +1399,7 @@ export default function PujaInteractiveClient() {
                     Select for Direct Booking ↓
                   </button>
                   <a
-                    href={`https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(`Namaste Acharya ji, mujhe North Indian Hindi Pandit ke sath ${puja.name} in Bengaluru book karni hai. Sabhi price aur samagri details accept hain, kripya seedha booking confirm karein.`)}`}
+                    href={`https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(`Namaste Acharya ji, mujhe North Indian Pandit in Bengaluru ke sath ${puja.name} book karni hai. Sabhi price aur samagri details accept hain, kripya seedha booking confirm karein.`)}`}
                     target="_blank"
                     rel="noreferrer"
                     className="w-full block text-center py-1.5 rounded-xl font-bold text-[11px] bg-emerald-700 hover:bg-emerald-800 text-white shadow-xs transition"
@@ -1428,10 +1429,10 @@ export default function PujaInteractiveClient() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-8">
             <span className="text-orange-700 font-extrabold uppercase tracking-widest text-[10px]">
-              North Indian Heritage &amp; Trust in Bengaluru
+              North Indian Pandit in Bengaluru Heritage &amp; Trust
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mt-1">
-              Why Devotees Choose North Indian Hindi Pandit in Bengaluru
+              Why Devotees Choose North Indian Pandit in Bengaluru
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
               Exclusively North Indian, Hindi, Maithili, and Bhojpuri speaking Gurukul-trained Vedic Pandits across all Bengaluru localities.
@@ -1511,7 +1512,7 @@ export default function PujaInteractiveClient() {
                 Fast Booking in Bengaluru
               </span>
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 mt-1">
-                Book a Verified North Indian Hindi Vedic Pandit in Bengaluru
+                Book a North Indian Pandit in Bengaluru
               </h2>
               <p className="text-orange-800 bg-orange-50 border border-orange-200 rounded-lg px-3 py-1.5 text-[11px] font-bold mt-2 inline-block">
                 ⚠️ Note: Services available exclusively for North Indian / Hindi, Maithili, Bhojpuri &amp; Sanskrit Puja rituals in Bengaluru.
@@ -1656,7 +1657,7 @@ export default function PujaInteractiveClient() {
                   disabled={loading}
                   className="flex-1 py-3 rounded-xl bg-gradient-to-r from-red-600 via-orange-600 to-amber-700 text-white font-black text-xs sm:text-sm shadow hover:scale-[1.01] active:scale-[0.99] transition disabled:opacity-50"
                 >
-                  {loading ? "Registering..." : "Book Hindi Pandit in Bengaluru →"}
+                  {loading ? "Registering..." : "Book North Indian Pandit in Bengaluru →"}
                 </button>
 
                 <button
@@ -1718,7 +1719,7 @@ export default function PujaInteractiveClient() {
 
           <div className="border-t border-orange-700/60 pt-4 text-left">
             <span className="block text-[11px] font-extrabold uppercase tracking-widest text-amber-300 mb-2.5 text-center">
-              Popular North Indian Vedic Searches in Bengaluru:
+              Popular North Indian Pandit in Bengaluru Searches:
             </span>
             <div className="flex flex-wrap gap-1.5 justify-center">
               {CLICKABLE_SEO_KEYWORDS.map((item) => (
@@ -1734,7 +1735,7 @@ export default function PujaInteractiveClient() {
           </div>
 
           <div className="border-t border-orange-600/70 pt-4 flex flex-col sm:flex-row items-center justify-between text-[11px] text-orange-100 gap-2">
-            <p>© 2026 PurohitSetu Bengaluru • North Indian Hindi Vedic Puja Services</p>
+            <p>© 2026 PurohitSetu Bengaluru • North Indian Pandit in Bengaluru &amp; Vedic Puja Services</p>
             <div className="bg-black/40 px-3.5 py-1 rounded-full text-white font-semibold border border-white/20">
               Helpline: +91 {SUPPORT_PHONE}
             </div>

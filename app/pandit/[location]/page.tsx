@@ -238,8 +238,8 @@ export async function generateMetadata({
   if (!locData) return {};
 
   return {
-    title: `Hindi & North Indian Vedic Pandit in ${locData.name}, Bengaluru (${locData.panditCount}) | PurohitSetu`,
-    description: `Book verified North Indian, Hindi, Bihari & Maithili Vedic Pandit in ${locData.name}, Bengaluru. ${locData.panditCount} available with ${locData.reachTime} reach time across ${locData.popularApartments.slice(0, 2).join(", ")}.`,
+    title: `North Indian Pandit in Bengaluru (${locData.name}) — Hindi Vedic Pandit (${locData.panditCount}) | PurohitSetu`,
+    description: `Book a North Indian Pandit in Bengaluru (${locData.name}) for Satyanarayan Katha, Vahan Puja, Sundarkand Path, Antim Sanskar & Vivah Sanskar. ${locData.panditCount} available with ${locData.reachTime} reach time across ${locData.popularApartments.slice(0, 2).join(", ")}.`,
     alternates: {
       canonical: `https://www.purohitsetu.in/pandit/${resolvedParams.location}`,
     },
@@ -274,7 +274,7 @@ export default async function LocalityPage({
       {
         "@type": "ListItem",
         position: 2,
-        name: `Hindi Pandit in ${locData.name}, Bengaluru`,
+        name: `North Indian Pandit in Bengaluru (${locData.name})`,
         item: `https://www.purohitsetu.in/pandit/${slug}`,
       },
     ],
@@ -283,7 +283,7 @@ export default async function LocalityPage({
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: `Hindi & North Indian Vedic Pandit in ${locData.name}, Bengaluru`,
+    name: `North Indian Pandit in Bengaluru (${locData.name}) — Hindi Vedic Rituals`,
     serviceType: "Hindu Vedic Puja & Hawan Services",
     provider: { "@id": "https://www.purohitsetu.in/#organization" },
     areaServed: { "@type": "Place", name: `${locData.name}, Bengaluru, Karnataka` },
@@ -314,7 +314,7 @@ export default async function LocalityPage({
           <div className="flex items-center gap-2">
             <a
               href={`https://wa.me/91${SUPPORT_PHONE}?text=${encodeURIComponent(
-                `Namaste, I want to book a North Indian Hindi Vedic Pandit in ${locData.name}, Bengaluru.`
+                `Namaste, I want to book a North Indian Pandit in Bengaluru (${locData.name}).`
               )}`}
               target="_blank"
               rel="noreferrer"
@@ -344,7 +344,7 @@ export default async function LocalityPage({
           </li>
           <li>/</li>
           <li className="font-semibold text-slate-900">
-            Hindi Pandit in {locData.name}, Bengaluru
+            North Indian Pandit in Bengaluru ({locData.name})
           </li>
         </ol>
       </nav>
@@ -353,7 +353,7 @@ export default async function LocalityPage({
       <section className="max-w-5xl mx-auto px-4 py-8 text-center">
         <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
           <span className="inline-block bg-orange-100 text-orange-950 border border-orange-300 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
-            📍 {locData.panditCount} in {locData.name}, Bengaluru
+            📍 North Indian Pandit in Bengaluru • {locData.panditCount} in {locData.name}
           </span>
           <span className="inline-block bg-emerald-100 text-emerald-950 border border-emerald-300 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
             ⚡ Avg Reach: {locData.reachTime}
@@ -361,10 +361,10 @@ export default async function LocalityPage({
         </div>
 
         <h1 className="text-2xl sm:text-4xl font-black text-slate-900 leading-tight mb-3">
-          Hindi &amp; North Indian Vedic Pandit in <span className="text-orange-700">{locData.name}</span>, Bengaluru
+          North Indian Pandit in Bengaluru (<span className="text-orange-700">{locData.name}</span>) — Hindi Vedic Rituals
         </h1>
         <p className="text-xs sm:text-sm text-slate-700 max-w-2xl mx-auto leading-relaxed mb-6">
-          {locData.communityVibe} Experienced North Indian Acharyas proficient exclusively in Hindi, Maithili, and Bhojpuri for all 39 Vedic rituals across {locData.name}, Bengaluru.
+          {locData.communityVibe} Book a North Indian Pandit in Bengaluru for {locData.name}, including Satyanarayan Katha, Vahan Puja, Sundarkand Path, Antim Sanskar, and Vivah Sanskar with experienced Hindi, Maithili, and Bhojpuri Acharyas.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-3">
@@ -387,7 +387,7 @@ export default async function LocalityPage({
       <section className="max-w-5xl mx-auto px-4 mb-6">
         <div className="bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-5 shadow-xs">
           <h2 className="text-xs font-black uppercase tracking-wider text-orange-950 mb-3 flex items-center gap-1.5">
-            <span>🏛️</span> Local Service Footprint in {locData.name}, Bengaluru
+            <span>🏛️</span> North Indian Pandit in Bengaluru Service Footprint ({locData.name})
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-700">
             <div>
@@ -415,9 +415,9 @@ export default async function LocalityPage({
         <div className="border-b border-amber-200 pb-2 mb-4 flex justify-between items-end">
           <div>
             <h2 className="text-lg font-black text-slate-900">
-              Hindi Vedic Ceremonies Conducted by North Indian Pandit in {locData.name}, Bengaluru
+              North Indian Pandit in Bengaluru for Hindi Vedic Ceremonies in {locData.name}
             </h2>
-            <p className="text-xs text-slate-600">All rituals performed with 100% Shastric vidhi and genuine hawan samagri in Bengaluru.</p>
+            <p className="text-xs text-slate-600">Satyanarayan Katha, Vahan Puja, Sundarkand Path, Antim Sanskar, Vivah Sanskar, and all Vedic rituals performed with 100% Shastric vidhi in Bengaluru.</p>
           </div>
           <span className="text-xs font-bold text-orange-800 bg-orange-100 px-2.5 py-1 rounded-full">
             {ALL_PUJAS_LIST.length} Rituals Available
@@ -448,10 +448,10 @@ export default async function LocalityPage({
       {/* CROSS-LINKING SILO: NEARBY LOCALITIES */}
       <section className="max-w-5xl mx-auto px-4 py-8 bg-amber-50/60 rounded-2xl border border-amber-200 my-6">
         <h3 className="text-xs font-extrabold text-orange-950 uppercase tracking-wider mb-2">
-          Also Serving Hindi Devotees Near {locData.name}, Bengaluru
+          North Indian Pandit in Bengaluru Near {locData.name}
         </h3>
         <p className="text-[11px] text-slate-600 mb-3">
-          Our verified North Indian Pandits travel to apartments and individual houses in adjacent Bengaluru zones:
+          Our verified North Indian Pandits in Bengaluru travel to apartments and individual houses in adjacent zones:
         </p>
         <div className="flex flex-wrap gap-2">
           {locData.nearby.map((nearSlug) => {
@@ -462,7 +462,7 @@ export default async function LocalityPage({
                 href={`/pandit/${nearSlug}`}
                 className="text-xs bg-white border border-amber-300 text-slate-800 hover:bg-orange-700 hover:text-white px-3 py-1.5 rounded-lg transition font-medium"
               >
-                Hindi Pandit in {nearName}, Bengaluru
+                North Indian Pandit in {nearName}, Bengaluru
               </Link>
             );
           })}
@@ -472,7 +472,7 @@ export default async function LocalityPage({
       {/* ALL BENGALURU LOCALITIES */}
       <section className="max-w-5xl mx-auto px-4 py-6">
         <h4 className="text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-2">
-          Complete Bengaluru Hindi Pandit Directory:
+          Complete North Indian Pandit in Bengaluru Directory:
         </h4>
         <div className="flex flex-wrap gap-1.5">
           {Object.entries(ALL_LOCALITIES).map(([key, item]) => (
@@ -494,7 +494,7 @@ export default async function LocalityPage({
       {/* FOOTER */}
       <footer className="bg-gradient-to-r from-orange-800 via-amber-800 to-orange-900 text-white py-6 px-4 text-center text-xs mt-12">
         <p className="font-medium text-orange-100">
-          © 2026 PurohitSetu Bengaluru • North Indian Hindi &amp; Vedic Purohit Services in {locData.name}, Bengaluru
+          © 2026 PurohitSetu Bengaluru • North Indian Pandit in Bengaluru &amp; Vedic Purohit Services in {locData.name}
         </p>
         <div className="mt-2 flex justify-center gap-3 text-[11px] text-orange-200">
           <Link href="/" className="hover:underline">Home</Link>
