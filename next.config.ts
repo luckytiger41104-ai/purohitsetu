@@ -39,6 +39,12 @@ const nextConfig: NextConfig = {
         destination: '/pandit/btm-layout/:service*',
         permanent: true,
       },
+      // Canonical Duplicate Fix for Grihpravesh Slug
+      {
+        source: '/pandit/:location/grihpravesh-puja',
+        destination: '/pandit/:location/griha-pravesh-puja',
+        permanent: true,
+      },
     ];
   },
   turbopack: {
