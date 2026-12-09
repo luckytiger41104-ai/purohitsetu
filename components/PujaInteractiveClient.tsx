@@ -1208,6 +1208,37 @@ export default function PujaInteractiveClient() {
 
   return (
     <>
+      {/* Hero Top Video Banner (purohitsetu.in) — No top crop, clean bottom watermark cover */}
+      <section
+        aria-label="PurohitSetu Vedic Ritual Showcase"
+        className="relative w-full overflow-hidden bg-stone-950 min-h-[250px] sm:min-h-[340px] lg:min-h-[400px] border-b border-amber-300/40"
+      >
+        <video
+          src="/videos/purohit-welcome.mp4"
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="metadata"
+          disablePictureInPicture
+          className="absolute inset-0 h-full w-full object-cover object-top scale-100 pointer-events-none select-none"
+        />
+
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent pointer-events-none"
+        />
+
+        <div className="relative z-10 flex min-h-[250px] sm:min-h-[340px] lg:min-h-[400px] w-full flex-col items-center justify-end px-4 pb-5 sm:pb-7 text-center">
+          <p className="font-serif text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-wide text-amber-300 drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)]">
+            purohitsetu.in
+          </p>
+          <p className="mt-1.5 max-w-2xl text-[11px] sm:text-sm font-semibold tracking-wide text-amber-50/95 drop-shadow-[0_1px_6px_rgba(0,0,0,0.95)]">
+            Vaidik Vidhi • Pramaanik Poojan • Trusted Pandit Service in Bengaluru
+          </p>
+        </div>
+      </section>
+
       <section className="max-w-4xl mx-auto px-4 pt-3 pb-6 text-center">
         <div className="flex flex-wrap items-center justify-center gap-2.5 mb-6">
           <a
@@ -1467,6 +1498,23 @@ export default function PujaInteractiveClient() {
               <p className="text-xs text-slate-600 leading-relaxed">
                 Our Pandits arrive equipped with authenticated Mango wood, Navagraha herbs, pure cow ghee, and Gangajal across Bengaluru.
               </p>
+            </div>
+          </div>
+
+          {/* Udyam / MSME Enterprise Registration Showcase */}
+          <div className="max-w-2xl mx-auto bg-white border border-amber-300 rounded-2xl p-4 sm:p-5 shadow-xs text-center">
+            <span className="text-[10px] font-extrabold uppercase tracking-widest text-orange-800 block mb-2">
+              Official MSME / Udyam Registration
+            </span>
+            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-amber-200 bg-amber-50">
+              <Image
+                src="/udyam-certificate.png"
+                alt="PurohitSetu Udyam Registered Enterprise MSME Certificate Bengaluru"
+                fill
+                loading="lazy"
+                sizes="(max-width: 768px) 100vw, 672px"
+                className="object-contain"
+              />
             </div>
           </div>
         </div>
